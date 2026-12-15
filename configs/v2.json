@@ -1,0 +1,2 @@
+{"base": "m1.json", "run_name": "v2", "priority": "low",
+ "description": "V2: M1 with reward R3 (partial credit for valid but wrong answers)", "reward": "R3"}

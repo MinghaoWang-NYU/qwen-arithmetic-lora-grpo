@@ -1,0 +1,3 @@
+{"base": "m1.json", "run_name": "l2", "priority": "low",
+ "description": "L2: M1 with attention r=1 and MLP r=2 (964,608 parameters)",
+ "lora": {"rank_pattern": {"gate_proj": 2, "up_proj": 2, "down_proj": 2}}}

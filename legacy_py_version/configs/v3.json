@@ -1,0 +1,3 @@
+{"base": "m2.json", "run_name": "v3", "priority": "medium",
+ "description": "V3: like M2 but on all training questions in random order (curriculum control)",
+ "train_ids": null}

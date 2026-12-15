@@ -1,0 +1,4 @@
+{"base": "grpo_base.json", "run_name": "m2", "priority": "high",
+ "description": "M2: main stage 2, continues M1 on the questions it has not mastered, G=16",
+ "init_adapter": "runs/m1/adapter", "train_ids": "runs/pr1/stage2_ids.txt",
+ "num_generations": 16, "max_steps": 250}

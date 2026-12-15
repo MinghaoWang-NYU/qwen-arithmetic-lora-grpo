@@ -1,0 +1,2 @@
+{"base": "s2_m1.json", "run_name": "s2_m1_s46", "priority": "high",
+ "description": "S2 stage 1 replicate with seed 46 (same S2 SFT adapter and settings)", "seed": 46}

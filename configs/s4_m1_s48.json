@@ -1,0 +1,2 @@
+{"base": "s4_m1.json", "run_name": "s4_m1_s48", "priority": "high",
+ "description": "S4 stage 1 replicate with seed 48 (same S4 SFT adapter and settings)", "seed": 48}

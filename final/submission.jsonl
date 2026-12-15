@@ -1,0 +1,600 @@
+{"id": "test_0000", "prediction": 45, "completion": "62 - 17 = 45\nFinal: 45", "num_tokens": 17, "truncated": false}
+{"id": "test_0001", "prediction": 216, "completion": "36 * 6 = 216\nFinal: 216", "num_tokens": 18, "truncated": false}
+{"id": "test_0002", "prediction": 32, "completion": "41 - 25 = 16\n16 * 2 = 32\nFinal: 32", "num_tokens": 27, "truncated": false}
+{"id": "test_0003", "prediction": 71, "completion": "21 + 50 = 71\nFinal: 71", "num_tokens": 17, "truncated": false}
+{"id": "test_0004", "prediction": 83, "completion": "98 - 15 = 83\nFinal: 83", "num_tokens": 17, "truncated": false}
+{"id": "test_0005", "prediction": 6, "completion": "79 - 73 = 6\nFinal: 6", "num_tokens": 15, "truncated": false}
+{"id": "test_0006", "prediction": 24, "completion": "90 - 84 = 6\n6 * 4 = 24\nFinal: 24", "num_tokens": 25, "truncated": false}
+{"id": "test_0007", "prediction": 126, "completion": "27 + 99 = 126\nFinal: 126", "num_tokens": 19, "truncated": false}
+{"id": "test_0008", "prediction": 1152, "completion": "21 * 5 = 105\n21 * 8 = 168\n105 + 16 = 121\n21 * 58 = 1218\n1218 - 66 = 1152\nFINAL: 1152", "num_tokens": 71, "truncated": false}
+{"id": "test_0009", "prediction": 105, "completion": "99 + 2 * 3 = 99 + 6 = 105\nFinal: 105", "num_tokens": 28, "truncated": false}
+{"id": "test_0010", "prediction": 113, "completion": "57 + 7 * 8 = 57 + 56 = 113\nFinal: 113", "num_tokens": 29, "truncated": false}
+{"id": "test_0011", "prediction": 56, "completion": "50 + 2 * 3 = 50 + 6 = 56\nFinal: 56", "num_tokens": 26, "truncated": false}
+{"id": "test_0012", "prediction": 140, "completion": "54 + 86 = 140\nFinal: 140", "num_tokens": 19, "truncated": false}
+{"id": "test_0013", "prediction": 1953, "completion": "35 * 5 = 175\n35 * 8 = 280\n175 + 28 = 203\n35 * 58 = 2030\n2030 - 77 = 1953\nFINAL: 1953", "num_tokens": 71, "truncated": false}
+{"id": "test_0014", "prediction": 24, "completion": "85 - 61 = 24\nFinal: 24", "num_tokens": 17, "truncated": false}
+{"id": "test_0015", "prediction": 534, "completion": "89 * 6 = 534\nFinal: 534", "num_tokens": 18, "truncated": false}
+{"id": "test_0016", "prediction": 20, "completion": "99 - 79 = 20\nFinal: 20", "num_tokens": 17, "truncated": false}
+{"id": "test_0017", "prediction": 104, "completion": "19 + 85 = 104\nFinal: 104", "num_tokens": 19, "truncated": false}
+{"id": "test_0018", "prediction": 16, "completion": "62 - 46 = 16\nFinal: 16", "num_tokens": 17, "truncated": false}
+{"id": "test_0019", "prediction": 124, "completion": "61 + 63 = 124\nFinal: 124", "num_tokens": 19, "truncated": false}
+{"id": "test_0020", "prediction": 101, "completion": "85 + 2 * 8 = 85 + 16 = 101\nFinal: 101", "num_tokens": 29, "truncated": false}
+{"id": "test_0021", "prediction": 82, "completion": "24 + 58 = 82\nFinal: 82", "num_tokens": 17, "truncated": false}
+{"id": "test_0022", "prediction": 15, "completion": "48 - 33 = 15\nFinal: 15", "num_tokens": 17, "truncated": false}
+{"id": "test_0023", "prediction": 108, "completion": "22 + 86 = 108\nFinal: 108", "num_tokens": 19, "truncated": false}
+{"id": "test_0024", "prediction": 1502, "completion": "17 * 9 = 153\n17 * 90 = 1530\n1530 - 28 = 1502\nFINAL: 1502", "num_tokens": 47, "truncated": false}
+{"id": "test_0025", "prediction": 109, "completion": "36 + 73 = 109\nFinal: 109", "num_tokens": 19, "truncated": false}
+{"id": "test_0026", "prediction": 210, "completion": "94 - 64 = 30\n30 * 7 = 210\nFinal: 210", "num_tokens": 29, "truncated": false}
+{"id": "test_0027", "prediction": 57, "completion": "83 - 26 = 57\nFinal: 57", "num_tokens": 17, "truncated": false}
+{"id": "test_0028", "prediction": 400, "completion": "62 - 12 = 50\n50 * 8 = 400\nFinal: 400", "num_tokens": 29, "truncated": false}
+{"id": "test_0029", "prediction": 31, "completion": "94 - 63 = 31\nFinal: 31", "num_tokens": 17, "truncated": false}
+{"id": "test_0030", "prediction": 124, "completion": "92 - 61 = 31\n31 * 4 = 124\nFinal: 124", "num_tokens": 29, "truncated": false}
+{"id": "test_0031", "prediction": 171, "completion": "19 * 9 = 171\nFinal: 171", "num_tokens": 18, "truncated": false}
+{"id": "test_0032", "prediction": 22, "completion": "76 - 54 = 22\nFinal: 22", "num_tokens": 17, "truncated": false}
+{"id": "test_0033", "prediction": 66, "completion": "68 - 57 = 11\n11 * 6 = 66\nFinal: 66", "num_tokens": 27, "truncated": false}
+{"id": "test_0034", "prediction": 324, "completion": "81 * 4 = 324\nFinal: 324", "num_tokens": 18, "truncated": false}
+{"id": "test_0035", "prediction": 9, "completion": "19 - 10 = 9\nFinal: 9", "num_tokens": 15, "truncated": false}
+{"id": "test_0036", "prediction": 6214, "completion": "70 * 8 = 560\n70 * 9 = 630\n560 + 63 = 623\n70 * 89 = 6230\n6230 - 16 = 6214\nFinal: 6214", "num_tokens": 71, "truncated": false}
+{"id": "test_0037", "prediction": 104, "completion": "37 + 67 = 104\nFinal: 104", "num_tokens": 19, "truncated": false}
+{"id": "test_0038", "prediction": 30, "completion": "90 - 60 = 30\nFinal: 30", "num_tokens": 17, "truncated": false}
+{"id": "test_0039", "prediction": 27, "completion": "59 - 32 = 27\nFinal: 27", "num_tokens": 17, "truncated": false}
+{"id": "test_0040", "prediction": 94, "completion": "44 + 50 = 94\nFinal: 94", "num_tokens": 17, "truncated": false}
+{"id": "test_0041", "prediction": 423, "completion": "84 - 37 = 47\n47 * 9 = 423\nFinal: 423", "num_tokens": 29, "truncated": false}
+{"id": "test_0042", "prediction": 88, "completion": "40 + 48 = 88\nFinal: 88", "num_tokens": 17, "truncated": false}
+{"id": "test_0043", "prediction": 5, "completion": "74 - 73 = 1\n1 * 5 = 5\nFinal: 5", "num_tokens": 23, "truncated": false}
+{"id": "test_0044", "prediction": 102, "completion": "28 - 11 = 17\n17 * 6 = 102\nFinal: 102", "num_tokens": 29, "truncated": false}
+{"id": "test_0045", "prediction": 134, "completion": "35 + 99 = 134\nFinal: 134", "num_tokens": 19, "truncated": false}
+{"id": "test_0046", "prediction": 315, "completion": "72 - 27 = 45\n45 * 7 = 315\nFinal: 315", "num_tokens": 29, "truncated": false}
+{"id": "test_0047", "prediction": 31, "completion": "59 - 28 = 31\nFinal: 31", "num_tokens": 17, "truncated": false}
+{"id": "test_0048", "prediction": 27, "completion": "18 + 3 * 3 = 18 + 9 = 27\nFinal: 27", "num_tokens": 26, "truncated": false}
+{"id": "test_0049", "prediction": 37, "completion": "75 - 38 = 37\nFinal: 37", "num_tokens": 17, "truncated": false}
+{"id": "test_0050", "prediction": 89, "completion": "79 + 2 * 5 = 79 + 10 = 89\nFinal: 89", "num_tokens": 27, "truncated": false}
+{"id": "test_0051", "prediction": 5788, "completion": "67 * 8 = 536\n67 * 7 = 469\n536 + 46 = 582\n67 * 87 = 5829\n5829 - 41 = 5788\nFinal: 5788", "num_tokens": 71, "truncated": false}
+{"id": "test_0052", "prediction": 32, "completion": "11 + 3 * 7 = 11 + 21 = 32\nFinal: 32", "num_tokens": 27, "truncated": false}
+{"id": "test_0053", "prediction": 2057, "completion": "44 * 4 = 176\n44 * 9 = 396\n176 + 39 = 215\n44 * 49 = 2156\n2156 - 99 = 2057\nFINAL: 2057", "num_tokens": 71, "truncated": false}
+{"id": "test_0054", "prediction": 1570, "completion": "20 * 8 = 160\n20 * 80 = 1600\n1600 - 30 = 1570\nFINAL: 1570", "num_tokens": 47, "truncated": false}
+{"id": "test_0055", "prediction": 104, "completion": "33 + 71 = 104\nFinal: 104", "num_tokens": 19, "truncated": false}
+{"id": "test_0056", "prediction": 55, "completion": "41 + 2 * 7 = 41 + 14 = 55\nFinal: 55", "num_tokens": 27, "truncated": false}
+{"id": "test_0057", "prediction": 6, "completion": "70 - 67 = 3\n3 * 2 = 6\nFinal: 6", "num_tokens": 23, "truncated": false}
+{"id": "test_0058", "prediction": 244, "completion": "96 - 35 = 61\n61 * 4 = 244\nFinal: 244", "num_tokens": 29, "truncated": false}
+{"id": "test_0059", "prediction": 5556, "completion": "69 * 8 = 552\n69 * 1 = 69\n552 + 6 = 558\n69 * 81 = 5589\n5589 - 33 = 5556\nFinal: 5556", "num_tokens": 69, "truncated": false}
+{"id": "test_0060", "prediction": 387, "completion": "43 * 9 = 387\nFinal: 387", "num_tokens": 18, "truncated": false}
+{"id": "test_0061", "prediction": 117, "completion": "13 * 9 = 117\nFinal: 117", "num_tokens": 18, "truncated": false}
+{"id": "test_0062", "prediction": 133, "completion": "81 - 62 = 19\n19 * 7 = 133\nFinal: 133", "num_tokens": 29, "truncated": false}
+{"id": "test_0063", "prediction": 110, "completion": "21 + 89 = 110\nFinal: 110", "num_tokens": 19, "truncated": false}
+{"id": "test_0064", "prediction": 300, "completion": "60 * 5 = 300\nFinal: 300", "num_tokens": 18, "truncated": false}
+{"id": "test_0065", "prediction": 6843, "completion": "72 * 9 = 648\n72 * 6 = 432\n648 + 43 = 691\n72 * 96 = 6912\n6912 - 69 = 6843\nFinal: 6843", "num_tokens": 71, "truncated": false}
+{"id": "test_0066", "prediction": 86, "completion": "19 + 67 = 86\nFinal: 86", "num_tokens": 17, "truncated": false}
+{"id": "test_0067", "prediction": 1, "completion": "42 - 41 = 1\nFinal: 1", "num_tokens": 15, "truncated": false}
+{"id": "test_0068", "prediction": 93, "completion": "28 + 65 = 93\nFinal: 93", "num_tokens": 17, "truncated": false}
+{"id": "test_0069", "prediction": 292, "completion": "73 * 4 = 292\nFinal: 292", "num_tokens": 18, "truncated": false}
+{"id": "test_0070", "prediction": 114, "completion": "33 + 81 = 114\nFinal: 114", "num_tokens": 19, "truncated": false}
+{"id": "test_0071", "prediction": 4509, "completion": "67 * 6 = 402\n67 * 8 = 536\n402 + 53 = 455\n67 * 68 = 4556\n4556 - 47 = 4509\nFinal: 4509", "num_tokens": 71, "truncated": false}
+{"id": "test_0072", "prediction": 26, "completion": "47 - 21 = 26\nFinal: 26", "num_tokens": 17, "truncated": false}
+{"id": "test_0073", "prediction": 25, "completion": "75 - 50 = 25\nFinal: 25", "num_tokens": 17, "truncated": false}
+{"id": "test_0074", "prediction": 54, "completion": "98 - 44 = 54\nFinal: 54", "num_tokens": 17, "truncated": false}
+{"id": "test_0075", "prediction": 116, "completion": "58 * 2 = 116\nFinal: 116", "num_tokens": 18, "truncated": false}
+{"id": "test_0076", "prediction": 64, "completion": "22 + 6 * 7 = 22 + 42 = 64\nFINAL: 64", "num_tokens": 27, "truncated": false}
+{"id": "test_0077", "prediction": 60, "completion": "15 * 4 = 60\nFinal: 60", "num_tokens": 16, "truncated": false}
+{"id": "test_0078", "prediction": 113, "completion": "38 + 75 = 113\nFinal: 113", "num_tokens": 19, "truncated": false}
+{"id": "test_0079", "prediction": 151, "completion": "97 + 6 * 9 = 97 + 54 = 151\nFinal: 151", "num_tokens": 29, "truncated": false}
+{"id": "test_0080", "prediction": 3638, "completion": "54 * 6 = 324\n54 * 8 = 432\n324 + 43 = 367\n54 * 68 = 3672\n3672 - 34 = 3638\nFinal: 3638", "num_tokens": 71, "truncated": false}
+{"id": "test_0081", "prediction": 145, "completion": "71 + 74 = 145\nFinal: 145", "num_tokens": 19, "truncated": false}
+{"id": "test_0082", "prediction": 59, "completion": "76 - 17 = 59\nFinal: 59", "num_tokens": 17, "truncated": false}
+{"id": "test_0083", "prediction": 132, "completion": "96 + 6 * 6 = 96 + 36 = 132\nFinal: 132", "num_tokens": 29, "truncated": false}
+{"id": "test_0084", "prediction": 92, "completion": "82 + 2 * 5 = 82 + 10 = 92\nFinal: 92", "num_tokens": 27, "truncated": false}
+{"id": "test_0085", "prediction": 2566, "completion": "32 * 8 = 256\n32 * 1 = 32\n256 + 3 = 259\n32 * 81 = 2592\n2592 - 26 = 2566\nFINAL: 2566", "num_tokens": 69, "truncated": false}
+{"id": "test_0086", "prediction": 34, "completion": "50 - 16 = 34\nFinal: 34", "num_tokens": 17, "truncated": false}
+{"id": "test_0087", "prediction": 395, "completion": "79 * 5 = 395\nFinal: 395", "num_tokens": 18, "truncated": false}
+{"id": "test_0088", "prediction": 252, "completion": "28 * 9 = 252\nFinal: 252", "num_tokens": 18, "truncated": false}
+{"id": "test_0089", "prediction": 217, "completion": "31 * 7 = 217\nFinal: 217", "num_tokens": 18, "truncated": false}
+{"id": "test_0090", "prediction": 174, "completion": "76 + 98 = 174\nFinal: 174", "num_tokens": 19, "truncated": false}
+{"id": "test_0091", "prediction": 72, "completion": "18 + 6 * 9 = 18 + 54 = 72\nFinal: 72", "num_tokens": 27, "truncated": false}
+{"id": "test_0092", "prediction": 92, "completion": "72 + 4 * 5 = 72 + 20 = 92\nFinal: 92", "num_tokens": 27, "truncated": false}
+{"id": "test_0093", "prediction": 70, "completion": "64 + 2 * 3 = 64 + 6 = 70\nFinal: 70", "num_tokens": 26, "truncated": false}
+{"id": "test_0094", "prediction": 113, "completion": "32 + 9 * 9 = 32 + 81 = 113\nFinal: 113", "num_tokens": 29, "truncated": false}
+{"id": "test_0095", "prediction": 5762, "completion": "62 * 9 = 558\n62 * 4 = 248\n558 + 24 = 582\n62 * 94 = 5828\n5828 - 66 = 5762\nFinal: 5762", "num_tokens": 71, "truncated": false}
+{"id": "test_0096", "prediction": 196, "completion": "90 - 41 = 49\n49 * 4 = 196\nFinal: 196", "num_tokens": 29, "truncated": false}
+{"id": "test_0097", "prediction": 5759, "completion": "72 * 8 = 576\n72 * 1 = 72\n576 + 7 = 583\n72 * 81 = 5832\n5832 - 73 = 5759\nFINAL: 5759", "num_tokens": 69, "truncated": false}
+{"id": "test_0098", "prediction": 10, "completion": "58 - 48 = 10\nFinal: 10", "num_tokens": 17, "truncated": false}
+{"id": "test_0099", "prediction": 162, "completion": "18 * 9 = 162\nFinal: 162", "num_tokens": 18, "truncated": false}
+{"id": "test_0100", "prediction": 128, "completion": "52 + 76 = 128\nFinal: 128", "num_tokens": 19, "truncated": false}
+{"id": "test_0101", "prediction": 531, "completion": "59 * 9 = 531\nFinal: 531", "num_tokens": 18, "truncated": false}
+{"id": "test_0102", "prediction": 6724, "completion": "77 * 8 = 616\n77 * 8 = 616\n616 + 61 = 677\n77 * 88 = 6776\n6776 - 52 = 6724\nFinal: 6724", "num_tokens": 71, "truncated": false}
+{"id": "test_0103", "prediction": 48, "completion": "15 + 33 = 48\nFinal: 48", "num_tokens": 17, "truncated": false}
+{"id": "test_0104", "prediction": 43, "completion": "22 + 3 * 7 = 22 + 21 = 43\nFinal: 43", "num_tokens": 27, "truncated": false}
+{"id": "test_0105", "prediction": 171, "completion": "77 - 58 = 19\n19 * 9 = 171\nFinal: 171", "num_tokens": 29, "truncated": false}
+{"id": "test_0106", "prediction": 2880, "completion": "32 * 9 = 288\n32 * 3 = 96\n288 + 9 = 297\n32 * 93 = 2976\n2976 - 96 = 2880\nFinal: 2880", "num_tokens": 69, "truncated": false}
+{"id": "test_0107", "prediction": 4053, "completion": "47 * 8 = 376\n47 * 8 = 376\n376 + 37 = 413\n47 * 88 = 4136\n4136 - 83 = 4053\nFinal: 4053", "num_tokens": 71, "truncated": false}
+{"id": "test_0108", "prediction": 1226, "completion": "17 * 7 = 119\n17 * 7 = 119\n119 + 11 = 130\n17 * 77 = 1309\n1309 - 83 = 1226\nFINAL: 1226", "num_tokens": 71, "truncated": false}
+{"id": "test_0109", "prediction": 131, "completion": "60 + 71 = 131\nFinal: 131", "num_tokens": 19, "truncated": false}
+{"id": "test_0110", "prediction": 22, "completion": "78 - 56 = 22\nFinal: 22", "num_tokens": 17, "truncated": false}
+{"id": "test_0111", "prediction": 7532, "completion": "84 * 9 = 756\n84 * 90 = 7560\n7560 - 28 = 7532\nFinal: 7532", "num_tokens": 47, "truncated": false}
+{"id": "test_0112", "prediction": 648, "completion": "72 * 9 = 648\nFinal: 648", "num_tokens": 18, "truncated": false}
+{"id": "test_0113", "prediction": 444, "completion": "74 * 6 = 444\nFinal: 444", "num_tokens": 18, "truncated": false}
+{"id": "test_0114", "prediction": 2, "completion": "85 - 83 = 2\nFinal: 2", "num_tokens": 15, "truncated": false}
+{"id": "test_0115", "prediction": 42, "completion": "83 - 76 = 7\n7 * 6 = 42\nFinal: 42", "num_tokens": 25, "truncated": false}
+{"id": "test_0116", "prediction": 90, "completion": "76 + 2 * 7 = 76 + 14 = 90\nFinal: 90", "num_tokens": 27, "truncated": false}
+{"id": "test_0117", "prediction": 256, "completion": "78 - 14 = 64\n64 * 4 = 256\nFinal: 256", "num_tokens": 29, "truncated": false}
+{"id": "test_0118", "prediction": 45, "completion": "90 - 85 = 5\n5 * 9 = 45\nFinal: 45", "num_tokens": 25, "truncated": false}
+{"id": "test_0119", "prediction": 28, "completion": "32 - 28 = 4\n4 * 7 = 28\nFinal: 28", "num_tokens": 25, "truncated": false}
+{"id": "test_0120", "prediction": 100, "completion": "28 + 8 * 9 = 28 + 72 = 100\nFinal: 100", "num_tokens": 29, "truncated": false}
+{"id": "test_0121", "prediction": 74, "completion": "59 + 3 * 5 = 59 + 15 = 74\nFinal: 74", "num_tokens": 27, "truncated": false}
+{"id": "test_0122", "prediction": 52, "completion": "97 - 45 = 52\nFinal: 52", "num_tokens": 17, "truncated": false}
+{"id": "test_0123", "prediction": 1984, "completion": "34 * 6 = 204\n34 * 1 = 34\n204 + 3 = 207\n34 * 61 = 2074\n2074 - 90 = 1984\nFINAL: 1984", "num_tokens": 69, "truncated": false}
+{"id": "test_0124", "prediction": 243, "completion": "27 * 9 = 243\nFinal: 243", "num_tokens": 18, "truncated": false}
+{"id": "test_0125", "prediction": 3323, "completion": "34 * 9 = 306\n34 * 9 = 306\n306 + 30 = 336\n34 * 99 = 3366\n3366 - 43 = 3323\nFinal: 3323", "num_tokens": 71, "truncated": false}
+{"id": "test_0126", "prediction": 55, "completion": "21 + 34 = 55\nFINAL: 55", "num_tokens": 17, "truncated": false}
+{"id": "test_0127", "prediction": 1385, "completion": "38 * 3 = 114\n38 * 8 = 304\n114 + 30 = 144\n38 * 38 = 1444\n1444 - 59 = 1385\nFINAL: 1385", "num_tokens": 71, "truncated": false}
+{"id": "test_0128", "prediction": 313, "completion": "10 * 4 = 40\n10 * 40 = 400\n400 - 87 = 313\nFinal: 313", "num_tokens": 42, "truncated": false}
+{"id": "test_0129", "prediction": 276, "completion": "69 * 4 = 276\nFinal: 276", "num_tokens": 18, "truncated": false}
+{"id": "test_0130", "prediction": 117, "completion": "53 + 64 = 117\nFinal: 117", "num_tokens": 19, "truncated": false}
+{"id": "test_0131", "prediction": 112, "completion": "92 + 4 * 5 = 92 + 20 = 112\nFinal: 112", "num_tokens": 29, "truncated": false}
+{"id": "test_0132", "prediction": 3, "completion": "47 - 44 = 3\nFinal: 3", "num_tokens": 15, "truncated": false}
+{"id": "test_0133", "prediction": 84, "completion": "41 - 20 = 21\n21 * 4 = 84\nFINAL: 84", "num_tokens": 27, "truncated": false}
+{"id": "test_0134", "prediction": 195, "completion": "39 * 5 = 195\nFinal: 195", "num_tokens": 18, "truncated": false}
+{"id": "test_0135", "prediction": 14, "completion": "82 - 68 = 14\nFinal: 14", "num_tokens": 17, "truncated": false}
+{"id": "test_0136", "prediction": 123, "completion": "57 - 16 = 41\n41 * 3 = 123\nFinal: 123", "num_tokens": 29, "truncated": false}
+{"id": "test_0137", "prediction": 145, "completion": "59 + 86 = 145\nFinal: 145", "num_tokens": 19, "truncated": false}
+{"id": "test_0138", "prediction": 104, "completion": "67 - 54 = 13\n13 * 8 = 104\nFinal: 104", "num_tokens": 29, "truncated": false}
+{"id": "test_0139", "prediction": 2820, "completion": "38 * 7 = 266\n38 * 6 = 228\n266 + 22 = 288\n38 * 76 = 2888\n2888 - 68 = 2820\nFINAL: 2820", "num_tokens": 71, "truncated": false}
+{"id": "test_0140", "prediction": 144, "completion": "96 - 72 = 24\n24 * 6 = 144\nFinal: 144", "num_tokens": 29, "truncated": false}
+{"id": "test_0141", "prediction": 152, "completion": "67 + 85 = 152\nFinal: 152", "num_tokens": 19, "truncated": false}
+{"id": "test_0142", "prediction": 43, "completion": "23 + 4 * 5 = 23 + 20 = 43\nFinal: 43", "num_tokens": 27, "truncated": false}
+{"id": "test_0143", "prediction": 623, "completion": "89 * 7 = 623\nFinal: 623", "num_tokens": 18, "truncated": false}
+{"id": "test_0144", "prediction": 76, "completion": "74 - 36 = 38\n38 * 2 = 76\nFinal: 76", "num_tokens": 27, "truncated": false}
+{"id": "test_0145", "prediction": 949, "completion": "28 * 3 = 84\n28 * 5 = 140\n84 + 14 = 98\n28 * 35 = 980\n980 - 31 = 949\nFINAL: 949", "num_tokens": 64, "truncated": false}
+{"id": "test_0146", "prediction": 228, "completion": "76 * 3 = 228\nFinal: 228", "num_tokens": 18, "truncated": false}
+{"id": "test_0147", "prediction": 116, "completion": "32 + 84 = 116\nFinal: 116", "num_tokens": 19, "truncated": false}
+{"id": "test_0148", "prediction": 69, "completion": "15 + 6 * 9 = 15 + 54 = 69\nFinal: 69", "num_tokens": 27, "truncated": false}
+{"id": "test_0149", "prediction": 204, "completion": "68 * 3 = 204\nFinal: 204", "num_tokens": 18, "truncated": false}
+{"id": "test_0150", "prediction": 7553, "completion": "79 * 9 = 711\n79 * 6 = 474\n711 + 47 = 758\n79 * 96 = 7584\n7584 - 31 = 7553\nFinal: 7553", "num_tokens": 71, "truncated": false}
+{"id": "test_0151", "prediction": 280, "completion": "40 * 7 = 280\nFinal: 280", "num_tokens": 18, "truncated": false}
+{"id": "test_0152", "prediction": 178, "completion": "89 * 2 = 178\nFinal: 178", "num_tokens": 18, "truncated": false}
+{"id": "test_0153", "prediction": 390, "completion": "78 * 5 = 390\nFinal: 390", "num_tokens": 18, "truncated": false}
+{"id": "test_0154", "prediction": 5489, "completion": "69 * 8 = 552\n69 * 80 = 5520\n5520 - 31 = 5489\nFinal: 5489", "num_tokens": 47, "truncated": false}
+{"id": "test_0155", "prediction": 92, "completion": "29 + 7 * 9 = 29 + 63 = 92\nFinal: 92", "num_tokens": 27, "truncated": false}
+{"id": "test_0156", "prediction": 159, "completion": "53 * 3 = 159\nFinal: 159", "num_tokens": 18, "truncated": false}
+{"id": "test_0157", "prediction": 26, "completion": "54 - 41 = 13\n13 * 2 = 26\nFinal: 26", "num_tokens": 27, "truncated": false}
+{"id": "test_0158", "prediction": 64, "completion": "19 + 45 = 64\nFinal: 64", "num_tokens": 17, "truncated": false}
+{"id": "test_0159", "prediction": 119, "completion": "56 + 63 = 119\nFinal: 119", "num_tokens": 19, "truncated": false}
+{"id": "test_0160", "prediction": 1044, "completion": "13 * 8 = 104\n13 * 3 = 39\n104 + 3 = 107\n13 * 83 = 1079\n1079 - 35 = 1044\nFINAL: 1044", "num_tokens": 69, "truncated": false}
+{"id": "test_0161", "prediction": 112, "completion": "54 + 58 = 112\nFinal: 112", "num_tokens": 19, "truncated": false}
+{"id": "test_0162", "prediction": 8, "completion": "52 - 50 = 2\n2 * 4 = 8\nFinal: 8", "num_tokens": 23, "truncated": false}
+{"id": "test_0163", "prediction": 130, "completion": "46 + 84 = 130\nFinal: 130", "num_tokens": 19, "truncated": false}
+{"id": "test_0164", "prediction": 2275, "completion": "26 * 8 = 208\n26 * 9 = 234\n208 + 23 = 231\n26 * 89 = 2314\n2314 - 39 = 2275\nFINAL: 2275", "num_tokens": 71, "truncated": false}
+{"id": "test_0165", "prediction": 78, "completion": "19 + 59 = 78\nFinal: 78", "num_tokens": 17, "truncated": false}
+{"id": "test_0166", "prediction": 60, "completion": "48 + 3 * 4 = 48 + 12 = 60\nFinal: 60", "num_tokens": 27, "truncated": false}
+{"id": "test_0167", "prediction": 105, "completion": "27 - 12 = 15\n15 * 7 = 105\nFinal: 105", "num_tokens": 29, "truncated": false}
+{"id": "test_0168", "prediction": 159, "completion": "78 + 9 * 9 = 78 + 81 = 159\nFinal: 159", "num_tokens": 29, "truncated": false}
+{"id": "test_0169", "prediction": 413, "completion": "59 * 7 = 413\nFinal: 413", "num_tokens": 18, "truncated": false}
+{"id": "test_0170", "prediction": 8250, "completion": "85 * 9 = 765\n85 * 8 = 680\n765 + 68 = 833\n85 * 98 = 8330\n8330 - 80 = 8250\nFinal: 8250", "num_tokens": 71, "truncated": false}
+{"id": "test_0171", "prediction": 408, "completion": "80 - 12 = 68\n68 * 6 = 408\nFinal: 408", "num_tokens": 29, "truncated": false}
+{"id": "test_0172", "prediction": 95, "completion": "39 + 7 * 8 = 39 + 56 = 95\nFinal: 95", "num_tokens": 27, "truncated": false}
+{"id": "test_0173", "prediction": 7118, "completion": "75 * 9 = 675\n75 * 6 = 450\n675 + 45 = 720\n75 * 96 = 7200\n7200 - 82 = 7118\nFINAL: 7118", "num_tokens": 71, "truncated": false}
+{"id": "test_0174", "prediction": 44, "completion": "79 - 35 = 44\nFinal: 44", "num_tokens": 17, "truncated": false}
+{"id": "test_0175", "prediction": 1049, "completion": "30 * 3 = 90\n30 * 6 = 180\n90 + 18 = 108\n30 * 36 = 1080\n1080 - 31 = 1049\nFINAL: 1049", "num_tokens": 69, "truncated": false}
+{"id": "test_0176", "prediction": 83, "completion": "68 + 3 * 5 = 68 + 15 = 83\nFinal: 83", "num_tokens": 27, "truncated": false}
+{"id": "test_0177", "prediction": 49, "completion": "83 - 76 = 7\n7 * 7 = 49\nFinal: 49", "num_tokens": 25, "truncated": false}
+{"id": "test_0178", "prediction": 105, "completion": "87 + 3 * 6 = 87 + 18 = 105\nFinal: 105", "num_tokens": 29, "truncated": false}
+{"id": "test_0179", "prediction": 364, "completion": "91 * 4 = 364\nFinal: 364", "num_tokens": 18, "truncated": false}
+{"id": "test_0180", "prediction": 4247, "completion": "65 * 6 = 390\n65 * 6 = 390\n390 + 39 = 429\n65 * 66 = 4290\n4290 - 43 = 4247\nFinal: 4247", "num_tokens": 71, "truncated": false}
+{"id": "test_0181", "prediction": 117, "completion": "21 + 96 = 117\nFINAL: 117", "num_tokens": 19, "truncated": false}
+{"id": "test_0182", "prediction": 39, "completion": "97 - 58 = 39\nFinal: 39", "num_tokens": 17, "truncated": false}
+{"id": "test_0183", "prediction": 5460, "completion": "66 * 8 = 528\n66 * 3 = 198\n528 + 19 = 547\n66 * 83 = 5478\n5478 - 18 = 5460\nFinal: 5460", "num_tokens": 71, "truncated": false}
+{"id": "test_0184", "prediction": 36, "completion": "49 - 13 = 36\nFinal: 36", "num_tokens": 17, "truncated": false}
+{"id": "test_0185", "prediction": 53, "completion": "92 - 39 = 53\nFinal: 53", "num_tokens": 17, "truncated": false}
+{"id": "test_0186", "prediction": 60, "completion": "20 * 3 = 60\nFinal: 60", "num_tokens": 16, "truncated": false}
+{"id": "test_0187", "prediction": 7, "completion": "27 - 26 = 1\n1 * 7 = 7\nFINAL: 7", "num_tokens": 23, "truncated": false}
+{"id": "test_0188", "prediction": 28, "completion": "11 + 17 = 28\nFinal: 28", "num_tokens": 17, "truncated": false}
+{"id": "test_0189", "prediction": 0, "completion": "14 - 14 = 0\n0 * 3 = 0\nFINAL: 0", "num_tokens": 23, "truncated": false}
+{"id": "test_0190", "prediction": 30, "completion": "74 - 44 = 30\nFinal: 30", "num_tokens": 17, "truncated": false}
+{"id": "test_0191", "prediction": 101, "completion": "52 + 7 * 7 = 52 + 49 = 101\nFinal: 101", "num_tokens": 29, "truncated": false}
+{"id": "test_0192", "prediction": 173, "completion": "76 + 97 = 173\nFinal: 173", "num_tokens": 19, "truncated": false}
+{"id": "test_0193", "prediction": 1570, "completion": "17 * 9 = 153\n17 * 7 = 119\n153 + 11 = 164\n17 * 97 = 1649\n1649 - 79 = 1570\nFINAL: 1570", "num_tokens": 71, "truncated": false}
+{"id": "test_0194", "prediction": 16, "completion": "84 - 68 = 16\nFinal: 16", "num_tokens": 17, "truncated": false}
+{"id": "test_0195", "prediction": 6739, "completion": "78 * 8 = 624\n78 * 7 = 546\n624 + 54 = 678\n78 * 87 = 6786\n6786 - 47 = 6739\nFinal: 6739", "num_tokens": 71, "truncated": false}
+{"id": "test_0196", "prediction": 240, "completion": "48 * 5 = 240\nFinal: 240", "num_tokens": 18, "truncated": false}
+{"id": "test_0197", "prediction": 434, "completion": "62 * 7 = 434\nFinal: 434", "num_tokens": 18, "truncated": false}
+{"id": "test_0198", "prediction": 245, "completion": "35 * 7 = 245\nFinal: 245", "num_tokens": 18, "truncated": false}
+{"id": "test_0199", "prediction": 4337, "completion": "65 * 6 = 390\n65 * 7 = 455\n390 + 45 = 435\n65 * 67 = 4355\n4355 - 18 = 4337\nFinal: 4337", "num_tokens": 71, "truncated": false}
+{"id": "test_0200", "prediction": 98, "completion": "90 + 2 * 4 = 90 + 8 = 98\nFinal: 98", "num_tokens": 26, "truncated": false}
+{"id": "test_0201", "prediction": 5186, "completion": "65 * 8 = 520\n65 * 80 = 5200\n5200 - 14 = 5186\nFinal: 5186", "num_tokens": 47, "truncated": false}
+{"id": "test_0202", "prediction": 125, "completion": "62 + 63 = 125\nFinal: 125", "num_tokens": 19, "truncated": false}
+{"id": "test_0203", "prediction": 12, "completion": "69 - 57 = 12\nFinal: 12", "num_tokens": 17, "truncated": false}
+{"id": "test_0204", "prediction": 124, "completion": "38 + 86 = 124\nFinal: 124", "num_tokens": 19, "truncated": false}
+{"id": "test_0205", "prediction": 24, "completion": "47 - 41 = 6\n6 * 4 = 24\nFinal: 24", "num_tokens": 25, "truncated": false}
+{"id": "test_0206", "prediction": 4573, "completion": "59 * 7 = 413\n59 * 9 = 531\n413 + 53 = 466\n59 * 79 = 4661\n4661 - 88 = 4573\nFinal: 4573", "num_tokens": 71, "truncated": false}
+{"id": "test_0207", "prediction": 87, "completion": "34 + 53 = 87\nFinal: 87", "num_tokens": 17, "truncated": false}
+{"id": "test_0208", "prediction": 30, "completion": "15 * 2 = 30\nFinal: 30", "num_tokens": 16, "truncated": false}
+{"id": "test_0209", "prediction": 65, "completion": "80 - 15 = 65\nFinal: 65", "num_tokens": 17, "truncated": false}
+{"id": "test_0210", "prediction": 128, "completion": "32 * 4 = 128\nFinal: 128", "num_tokens": 18, "truncated": false}
+{"id": "test_0211", "prediction": 28, "completion": "81 - 53 = 28\nFinal: 28", "num_tokens": 17, "truncated": false}
+{"id": "test_0212", "prediction": 76, "completion": "85 - 47 = 38\n38 * 2 = 76\nFinal: 76", "num_tokens": 27, "truncated": false}
+{"id": "test_0213", "prediction": 25, "completion": "51 - 26 = 25\nFinal: 25", "num_tokens": 17, "truncated": false}
+{"id": "test_0214", "prediction": 513, "completion": "57 * 9 = 513\nFinal: 513", "num_tokens": 18, "truncated": false}
+{"id": "test_0215", "prediction": 608, "completion": "95 - 19 = 76\n76 * 8 = 608\nFinal: 608", "num_tokens": 29, "truncated": false}
+{"id": "test_0216", "prediction": 536, "completion": "67 * 8 = 536\nFinal: 536", "num_tokens": 18, "truncated": false}
+{"id": "test_0217", "prediction": 99, "completion": "81 - 48 = 33\n33 * 3 = 99\nFinal: 99", "num_tokens": 27, "truncated": false}
+{"id": "test_0218", "prediction": 84, "completion": "66 + 2 * 9 = 66 + 18 = 84\nFinal: 84", "num_tokens": 27, "truncated": false}
+{"id": "test_0219", "prediction": 175, "completion": "86 + 89 = 175\nFinal: 175", "num_tokens": 19, "truncated": false}
+{"id": "test_0220", "prediction": 11, "completion": "68 - 57 = 11\nFinal: 11", "num_tokens": 17, "truncated": false}
+{"id": "test_0221", "prediction": 29, "completion": "97 - 68 = 29\nFinal: 29", "num_tokens": 17, "truncated": false}
+{"id": "test_0222", "prediction": 184, "completion": "92 - 69 = 23\n23 * 8 = 184\nFinal: 184", "num_tokens": 29, "truncated": false}
+{"id": "test_0223", "prediction": 77, "completion": "50 + 3 * 9 = 50 + 27 = 77\nFinal: 77", "num_tokens": 27, "truncated": false}
+{"id": "test_0224", "prediction": 48, "completion": "40 - 16 = 24\n24 * 2 = 48\nFINAL: 48", "num_tokens": 27, "truncated": false}
+{"id": "test_0225", "prediction": 72, "completion": "54 + 3 * 6 = 54 + 18 = 72\nFinal: 72", "num_tokens": 27, "truncated": false}
+{"id": "test_0226", "prediction": 136, "completion": "73 + 7 * 9 = 73 + 63 = 136\nFinal: 136", "num_tokens": 29, "truncated": false}
+{"id": "test_0227", "prediction": 160, "completion": "40 * 4 = 160\nFinal: 160", "num_tokens": 18, "truncated": false}
+{"id": "test_0228", "prediction": 58, "completion": "46 + 3 * 4 = 46 + 12 = 58\nFinal: 58", "num_tokens": 27, "truncated": false}
+{"id": "test_0229", "prediction": 1840, "completion": "25 * 7 = 175\n25 * 4 = 100\n175 + 10 = 185\n25 * 74 = 1850\n1850 - 10 = 1840\nFINAL: 1840", "num_tokens": 71, "truncated": false}
+{"id": "test_0230", "prediction": 375, "completion": "75 * 5 = 375\nFinal: 375", "num_tokens": 18, "truncated": false}
+{"id": "test_0231", "prediction": 63, "completion": "96 - 33 = 63\nFinal: 63", "num_tokens": 17, "truncated": false}
+{"id": "test_0232", "prediction": 248, "completion": "86 - 24 = 62\n62 * 4 = 248\nFinal: 248", "num_tokens": 29, "truncated": false}
+{"id": "test_0233", "prediction": 1760, "completion": "36 * 5 = 180\n36 * 1 = 36\n180 + 3 = 183\n36 * 51 = 1836\n1836 - 66 = 1760\nFINAL: 1760", "num_tokens": 69, "truncated": false}
+{"id": "test_0234", "prediction": 208, "completion": "40 - 14 = 26\n26 * 8 = 208\nFinal: 208", "num_tokens": 29, "truncated": false}
+{"id": "test_0235", "prediction": 121, "completion": "30 + 91 = 121\nFinal: 121", "num_tokens": 19, "truncated": false}
+{"id": "test_0236", "prediction": 5105, "completion": "60 * 8 = 480\n60 * 6 = 360\n480 + 36 = 516\n60 * 86 = 5160\n5160 - 55 = 5105\nFinal: 5105", "num_tokens": 71, "truncated": false}
+{"id": "test_0237", "prediction": 20, "completion": "47 - 27 = 20\nFinal: 20", "num_tokens": 17, "truncated": false}
+{"id": "test_0238", "prediction": 805, "completion": "19 * 4 = 76\n19 * 3 = 57\n76 + 5 = 81\n19 * 43 = 817\n817 - 12 = 805\nFinal: 805", "num_tokens": 62, "truncated": false}
+{"id": "test_0239", "prediction": 1805, "completion": "39 * 4 = 156\n39 * 7 = 273\n156 + 27 = 183\n39 * 47 = 1833\n1833 - 28 = 1805\nFINAL: 1805", "num_tokens": 71, "truncated": false}
+{"id": "test_0240", "prediction": 105, "completion": "15 * 7 = 105\nFinal: 105", "num_tokens": 18, "truncated": false}
+{"id": "test_0241", "prediction": 48, "completion": "31 - 25 = 6\n6 * 8 = 48\nFinal: 48", "num_tokens": 25, "truncated": false}
+{"id": "test_0242", "prediction": 87, "completion": "22 + 65 = 87\nFinal: 87", "num_tokens": 17, "truncated": false}
+{"id": "test_0243", "prediction": 40, "completion": "25 - 15 = 10\n10 * 4 = 40\nFINAL: 40", "num_tokens": 27, "truncated": false}
+{"id": "test_0244", "prediction": 207, "completion": "91 - 68 = 23\n23 * 9 = 207\nFinal: 207", "num_tokens": 29, "truncated": false}
+{"id": "test_0245", "prediction": 83, "completion": "34 + 49 = 83\nFinal: 83", "num_tokens": 17, "truncated": false}
+{"id": "test_0246", "prediction": 75, "completion": "23 + 52 = 75\nFinal: 75", "num_tokens": 17, "truncated": false}
+{"id": "test_0247", "prediction": 13, "completion": "75 - 62 = 13\nFinal: 13", "num_tokens": 17, "truncated": false}
+{"id": "test_0248", "prediction": 1765, "completion": "20 * 9 = 180\n20 * 2 = 40\n180 + 4 = 184\n20 * 92 = 1840\n1840 - 75 = 1765\nFINAL: 1765", "num_tokens": 69, "truncated": false}
+{"id": "test_0249", "prediction": 73, "completion": "58 + 3 * 5 = 58 + 15 = 73\nFinal: 73", "num_tokens": 27, "truncated": false}
+{"id": "test_0250", "prediction": 143, "completion": "87 + 7 * 8 = 87 + 56 = 143\nFinal: 143", "num_tokens": 29, "truncated": false}
+{"id": "test_0251", "prediction": 24, "completion": "45 - 21 = 24\nFinal: 24", "num_tokens": 17, "truncated": false}
+{"id": "test_0252", "prediction": 161, "completion": "23 * 7 = 161\nFinal: 161", "num_tokens": 18, "truncated": false}
+{"id": "test_0253", "prediction": 846, "completion": "94 * 9 = 846\nFinal: 846", "num_tokens": 18, "truncated": false}
+{"id": "test_0254", "prediction": 117, "completion": "87 + 5 * 6 = 87 + 30 = 117\nFinal: 117", "num_tokens": 29, "truncated": false}
+{"id": "test_0255", "prediction": 150, "completion": "91 - 61 = 30\n30 * 5 = 150\nFinal: 150", "num_tokens": 29, "truncated": false}
+{"id": "test_0256", "prediction": 118, "completion": "31 + 87 = 118\nFinal: 118", "num_tokens": 19, "truncated": false}
+{"id": "test_0257", "prediction": 28, "completion": "87 - 59 = 28\nFinal: 28", "num_tokens": 17, "truncated": false}
+{"id": "test_0258", "prediction": 28, "completion": "10 + 2 * 9 = 10 + 18 = 28\nFinal: 28", "num_tokens": 27, "truncated": false}
+{"id": "test_0259", "prediction": 98, "completion": "44 + 6 * 9 = 44 + 54 = 98\nFinal: 98", "num_tokens": 27, "truncated": false}
+{"id": "test_0260", "prediction": 88, "completion": "41 + 47 = 88\nFinal: 88", "num_tokens": 17, "truncated": false}
+{"id": "test_0261", "prediction": 414, "completion": "69 * 6 = 414\nFinal: 414", "num_tokens": 18, "truncated": false}
+{"id": "test_0262", "prediction": 30, "completion": "45 - 15 = 30\nFinal: 30", "num_tokens": 17, "truncated": false}
+{"id": "test_0263", "prediction": 6, "completion": "84 - 78 = 6\nFinal: 6", "num_tokens": 15, "truncated": false}
+{"id": "test_0264", "prediction": 69, "completion": "97 - 28 = 69\nFinal: 69", "num_tokens": 17, "truncated": false}
+{"id": "test_0265", "prediction": 149, "completion": "95 + 6 * 9 = 95 + 54 = 149\nFinal: 149", "num_tokens": 29, "truncated": false}
+{"id": "test_0266", "prediction": 232, "completion": "58 * 4 = 232\nFinal: 232", "num_tokens": 18, "truncated": false}
+{"id": "test_0267", "prediction": 8, "completion": "66 - 58 = 8\nFinal: 8", "num_tokens": 15, "truncated": false}
+{"id": "test_0268", "prediction": 64, "completion": "43 + 3 * 7 = 43 + 21 = 64\nFinal: 64", "num_tokens": 27, "truncated": false}
+{"id": "test_0269", "prediction": 135, "completion": "15 * 9 = 135\nFinal: 135", "num_tokens": 18, "truncated": false}
+{"id": "test_0270", "prediction": 45, "completion": "16 + 29 = 45\nFinal: 45", "num_tokens": 17, "truncated": false}
+{"id": "test_0271", "prediction": 78, "completion": "51 + 3 * 9 = 51 + 27 = 78\nFinal: 78", "num_tokens": 27, "truncated": false}
+{"id": "test_0272", "prediction": 2, "completion": "69 - 67 = 2\nFinal: 2", "num_tokens": 15, "truncated": false}
+{"id": "test_0273", "prediction": 71, "completion": "83 - 12 = 71\nFinal: 71", "num_tokens": 17, "truncated": false}
+{"id": "test_0274", "prediction": 63, "completion": "77 - 14 = 63\nFinal: 63", "num_tokens": 17, "truncated": false}
+{"id": "test_0275", "prediction": 26, "completion": "36 - 23 = 13\n13 * 2 = 26\nFINAL: 26", "num_tokens": 27, "truncated": false}
+{"id": "test_0276", "prediction": 2155, "completion": "27 * 8 = 216\n27 * 3 = 81\n216 + 8 = 224\n27 * 83 = 2241\n2241 - 86 = 2155\nFINAL: 2155", "num_tokens": 69, "truncated": false}
+{"id": "test_0277", "prediction": 840, "completion": "22 * 4 = 88\n22 * 2 = 44\n88 + 4 = 92\n22 * 42 = 924\n924 - 84 = 840\nFINAL: 840", "num_tokens": 62, "truncated": false}
+{"id": "test_0278", "prediction": 175, "completion": "87 + 88 = 175\nFinal: 175", "num_tokens": 19, "truncated": false}
+{"id": "test_0279", "prediction": 90, "completion": "60 - 42 = 18\n18 * 5 = 90\nFinal: 90", "num_tokens": 27, "truncated": false}
+{"id": "test_0280", "prediction": 29, "completion": "70 - 41 = 29\nFinal: 29", "num_tokens": 17, "truncated": false}
+{"id": "test_0281", "prediction": 141, "completion": "46 + 95 = 141\nFinal: 141", "num_tokens": 19, "truncated": false}
+{"id": "test_0282", "prediction": 33, "completion": "11 * 3 = 33\nFinal: 33", "num_tokens": 16, "truncated": false}
+{"id": "test_0283", "prediction": 432, "completion": "84 - 36 = 48\n48 * 9 = 432\nFinal: 432", "num_tokens": 29, "truncated": false}
+{"id": "test_0284", "prediction": 45, "completion": "70 - 65 = 5\n5 * 9 = 45\nFinal: 45", "num_tokens": 25, "truncated": false}
+{"id": "test_0285", "prediction": 54, "completion": "30 + 3 * 8 = 30 + 24 = 54\nFinal: 54", "num_tokens": 27, "truncated": false}
+{"id": "test_0286", "prediction": 136, "completion": "34 * 4 = 136\nFinal: 136", "num_tokens": 18, "truncated": false}
+{"id": "test_0287", "prediction": 104, "completion": "38 + 66 = 104\nFinal: 104", "num_tokens": 19, "truncated": false}
+{"id": "test_0288", "prediction": 50, "completion": "85 - 35 = 50\nFinal: 50", "num_tokens": 17, "truncated": false}
+{"id": "test_0289", "prediction": 22, "completion": "10 + 2 * 6 = 10 + 12 = 22\nFinal: 22", "num_tokens": 27, "truncated": false}
+{"id": "test_0290", "prediction": 154, "completion": "69 + 85 = 154\nFinal: 154", "num_tokens": 19, "truncated": false}
+{"id": "test_0291", "prediction": 83, "completion": "69 + 2 * 7 = 69 + 14 = 83\nFinal: 83", "num_tokens": 27, "truncated": false}
+{"id": "test_0292", "prediction": 7, "completion": "92 - 85 = 7\nFinal: 7", "num_tokens": 15, "truncated": false}
+{"id": "test_0293", "prediction": 7, "completion": "79 - 72 = 7\nFinal: 7", "num_tokens": 15, "truncated": false}
+{"id": "test_0294", "prediction": 312, "completion": "78 * 4 = 312\nFinal: 312", "num_tokens": 18, "truncated": false}
+{"id": "test_0295", "prediction": 64, "completion": "99 - 35 = 64\nFinal: 64", "num_tokens": 17, "truncated": false}
+{"id": "test_0296", "prediction": 103, "completion": "38 + 65 = 103\nFinal: 103", "num_tokens": 19, "truncated": false}
+{"id": "test_0297", "prediction": 33, "completion": "15 + 2 * 9 = 15 + 18 = 33\nFinal: 33", "num_tokens": 27, "truncated": false}
+{"id": "test_0298", "prediction": 118, "completion": "24 + 94 = 118\nFinal: 118", "num_tokens": 19, "truncated": false}
+{"id": "test_0299", "prediction": 49, "completion": "62 - 13 = 49\nFinal: 49", "num_tokens": 17, "truncated": false}
+{"id": "test_0300", "prediction": 54, "completion": "69 - 15 = 54\nFinal: 54", "num_tokens": 17, "truncated": false}
+{"id": "test_0301", "prediction": 681, "completion": "15 * 5 = 75\n15 * 50 = 750\n750 - 69 = 681\nFINAL: 681", "num_tokens": 42, "truncated": false}
+{"id": "test_0302", "prediction": 7687, "completion": "84 * 9 = 756\n84 * 2 = 168\n756 + 16 = 772\n84 * 92 = 7728\n7728 - 41 = 7687\nFinal: 7687", "num_tokens": 71, "truncated": false}
+{"id": "test_0303", "prediction": 195, "completion": "65 * 3 = 195\nFinal: 195", "num_tokens": 18, "truncated": false}
+{"id": "test_0304", "prediction": 42, "completion": "93 - 87 = 6\n6 * 7 = 42\nFinal: 42", "num_tokens": 25, "truncated": false}
+{"id": "test_0305", "prediction": 93, "completion": "69 + 3 * 8 = 69 + 24 = 93\nFinal: 93", "num_tokens": 27, "truncated": false}
+{"id": "test_0306", "prediction": 78, "completion": "92 - 14 = 78\nFinal: 78", "num_tokens": 17, "truncated": false}
+{"id": "test_0307", "prediction": 588, "completion": "98 * 6 = 588\nFinal: 588", "num_tokens": 18, "truncated": false}
+{"id": "test_0308", "prediction": 80, "completion": "63 - 43 = 20\n20 * 4 = 80\nFINAL: 80", "num_tokens": 27, "truncated": false}
+{"id": "test_0309", "prediction": 3612, "completion": "37 * 9 = 333\n37 * 9 = 333\n333 + 33 = 366\n37 * 99 = 3663\n3663 - 51 = 3612\nFinal: 3612", "num_tokens": 71, "truncated": false}
+{"id": "test_0310", "prediction": 51, "completion": "16 + 5 * 7 = 16 + 35 = 51\nFinal: 51", "num_tokens": 27, "truncated": false}
+{"id": "test_0311", "prediction": 546, "completion": "78 * 7 = 546\nFinal: 546", "num_tokens": 18, "truncated": false}
+{"id": "test_0312", "prediction": 70, "completion": "47 - 12 = 35\n35 * 2 = 70\nFinal: 70", "num_tokens": 27, "truncated": false}
+{"id": "test_0313", "prediction": 2784, "completion": "36 * 7 = 252\n36 * 9 = 324\n252 + 32 = 284\n36 * 79 = 2844\n2844 - 60 = 2784\nFINAL: 2784", "num_tokens": 71, "truncated": false}
+{"id": "test_0314", "prediction": 541, "completion": "19 * 3 = 57\n19 * 3 = 57\n57 + 5 = 62\n19 * 33 = 627\n627 - 86 = 541\nFinal: 541", "num_tokens": 62, "truncated": false}
+{"id": "test_0315", "prediction": 116, "completion": "92 + 3 * 8 = 92 + 24 = 116\nFinal: 116", "num_tokens": 29, "truncated": false}
+{"id": "test_0316", "prediction": 21, "completion": "52 - 31 = 21\nFinal: 21", "num_tokens": 17, "truncated": false}
+{"id": "test_0317", "prediction": 88, "completion": "39 + 49 = 88\nFinal: 88", "num_tokens": 17, "truncated": false}
+{"id": "test_0318", "prediction": 582, "completion": "97 * 6 = 582\nFinal: 582", "num_tokens": 18, "truncated": false}
+{"id": "test_0319", "prediction": 70, "completion": "10 * 7 = 70\nFinal: 70", "num_tokens": 16, "truncated": false}
+{"id": "test_0320", "prediction": 57, "completion": "47 - 28 = 19\n19 * 3 = 57\nFinal: 57", "num_tokens": 27, "truncated": false}
+{"id": "test_0321", "prediction": 240, "completion": "57 - 27 = 30\n30 * 8 = 240\nFinal: 240", "num_tokens": 29, "truncated": false}
+{"id": "test_0322", "prediction": 87, "completion": "51 + 4 * 9 = 51 + 36 = 87\nFinal: 87", "num_tokens": 27, "truncated": false}
+{"id": "test_0323", "prediction": 67, "completion": "57 + 2 * 5 = 57 + 10 = 67\nFinal: 67", "num_tokens": 27, "truncated": false}
+{"id": "test_0324", "prediction": 152, "completion": "69 + 83 = 152\nFinal: 152", "num_tokens": 19, "truncated": false}
+{"id": "test_0325", "prediction": 42, "completion": "14 * 3 = 42\nFinal: 42", "num_tokens": 16, "truncated": false}
+{"id": "test_0326", "prediction": 140, "completion": "49 + 91 = 140\nFinal: 140", "num_tokens": 19, "truncated": false}
+{"id": "test_0327", "prediction": 86, "completion": "66 + 4 * 5 = 66 + 20 = 86\nFinal: 86", "num_tokens": 27, "truncated": false}
+{"id": "test_0328", "prediction": 94, "completion": "46 + 48 = 94\nFinal: 94", "num_tokens": 17, "truncated": false}
+{"id": "test_0329", "prediction": 10, "completion": "87 - 77 = 10\nFinal: 10", "num_tokens": 17, "truncated": false}
+{"id": "test_0330", "prediction": 2883, "completion": "39 * 7 = 273\n39 * 5 = 195\n273 + 19 = 292\n39 * 75 = 2925\n2925 - 42 = 2883\nFinal: 2883", "num_tokens": 71, "truncated": false}
+{"id": "test_0331", "prediction": 249, "completion": "83 * 3 = 249\nFinal: 249", "num_tokens": 18, "truncated": false}
+{"id": "test_0332", "prediction": 86, "completion": "77 + 3 * 3 = 77 + 9 = 86\nFinal: 86", "num_tokens": 26, "truncated": false}
+{"id": "test_0333", "prediction": 112, "completion": "40 + 8 * 9 = 40 + 72 = 112\nFinal: 112", "num_tokens": 29, "truncated": false}
+{"id": "test_0334", "prediction": 264, "completion": "66 * 4 = 264\nFinal: 264", "num_tokens": 18, "truncated": false}
+{"id": "test_0335", "prediction": 69, "completion": "24 + 5 * 9 = 24 + 45 = 69\nFINAL: 69", "num_tokens": 27, "truncated": false}
+{"id": "test_0336", "prediction": 219, "completion": "73 * 3 = 219\nFinal: 219", "num_tokens": 18, "truncated": false}
+{"id": "test_0337", "prediction": 60, "completion": "30 * 2 = 60\nFinal: 60", "num_tokens": 16, "truncated": false}
+{"id": "test_0338", "prediction": 216, "completion": "24 * 9 = 216\nFinal: 216", "num_tokens": 18, "truncated": false}
+{"id": "test_0339", "prediction": 485, "completion": "11 * 5 = 55\n11 * 2 = 22\n55 + 2 = 57\n11 * 52 = 572\n572 - 87 = 485\nFinal: 485", "num_tokens": 62, "truncated": false}
+{"id": "test_0340", "prediction": 1733, "completion": "18 * 9 = 162\n18 * 8 = 144\n162 + 14 = 176\n18 * 98 = 1764\n1764 - 31 = 1733\nFINAL: 1733", "num_tokens": 71, "truncated": false}
+{"id": "test_0341", "prediction": 49, "completion": "63 - 14 = 49\nFinal: 49", "num_tokens": 17, "truncated": false}
+{"id": "test_0342", "prediction": 87, "completion": "60 + 3 * 9 = 60 + 27 = 87\nFinal: 87", "num_tokens": 27, "truncated": false}
+{"id": "test_0343", "prediction": 42, "completion": "59 - 17 = 42\nFinal: 42", "num_tokens": 17, "truncated": false}
+{"id": "test_0344", "prediction": 462, "completion": "84 - 18 = 66\n66 * 7 = 462\nFinal: 462", "num_tokens": 29, "truncated": false}
+{"id": "test_0345", "prediction": 38, "completion": "11 + 3 * 9 = 11 + 27 = 38\nFinal: 38", "num_tokens": 27, "truncated": false}
+{"id": "test_0346", "prediction": 8342, "completion": "85 * 9 = 765\n85 * 9 = 765\n765 + 76 = 841\n85 * 99 = 8415\n8415 - 73 = 8342\nFinal: 8342", "num_tokens": 71, "truncated": false}
+{"id": "test_0347", "prediction": 56, "completion": "66 - 58 = 8\n8 * 7 = 56\nFinal: 56", "num_tokens": 25, "truncated": false}
+{"id": "test_0348", "prediction": 330, "completion": "66 * 5 = 330\nFinal: 330", "num_tokens": 18, "truncated": false}
+{"id": "test_0349", "prediction": 69, "completion": "92 - 23 = 69\nFinal: 69", "num_tokens": 17, "truncated": false}
+{"id": "test_0350", "prediction": 224, "completion": "32 * 7 = 224\nFinal: 224", "num_tokens": 18, "truncated": false}
+{"id": "test_0351", "prediction": 738, "completion": "82 * 9 = 738\nFinal: 738", "num_tokens": 18, "truncated": false}
+{"id": "test_0352", "prediction": 100, "completion": "15 + 85 = 100\nFinal: 100", "num_tokens": 19, "truncated": false}
+{"id": "test_0353", "prediction": 4, "completion": "60 - 58 = 2\n2 * 2 = 4\nFinal: 4", "num_tokens": 23, "truncated": false}
+{"id": "test_0354", "prediction": 22, "completion": "95 - 73 = 22\nFinal: 22", "num_tokens": 17, "truncated": false}
+{"id": "test_0355", "prediction": 100, "completion": "66 - 46 = 20\n20 * 5 = 100\nFinal: 100", "num_tokens": 29, "truncated": false}
+{"id": "test_0356", "prediction": 3, "completion": "21 - 18 = 3\nFinal: 3", "num_tokens": 15, "truncated": false}
+{"id": "test_0357", "prediction": 1381, "completion": "34 * 4 = 136\n34 * 1 = 34\n136 + 3 = 139\n34 * 41 = 1394\n1394 - 13 = 1381\nFinal: 1381", "num_tokens": 69, "truncated": false}
+{"id": "test_0358", "prediction": 480, "completion": "96 * 5 = 480\nFinal: 480", "num_tokens": 18, "truncated": false}
+{"id": "test_0359", "prediction": 76, "completion": "19 * 4 = 76\nFinal: 76", "num_tokens": 16, "truncated": false}
+{"id": "test_0360", "prediction": 41, "completion": "70 - 29 = 41\nFinal: 41", "num_tokens": 17, "truncated": false}
+{"id": "test_0361", "prediction": 63, "completion": "87 - 66 = 21\n21 * 3 = 63\nFinal: 63", "num_tokens": 27, "truncated": false}
+{"id": "test_0362", "prediction": 183, "completion": "11 * 1 = 11\n11 * 8 = 88\n11 + 8 = 19\n11 * 18 = 198\n198 - 15 = 183\nFINAL: 183", "num_tokens": 62, "truncated": false}
+{"id": "test_0363", "prediction": 59, "completion": "23 + 36 = 59\nFinal: 59", "num_tokens": 17, "truncated": false}
+{"id": "test_0364", "prediction": 13, "completion": "34 - 21 = 13\nFinal: 13", "num_tokens": 17, "truncated": false}
+{"id": "test_0365", "prediction": 142, "completion": "44 + 98 = 142\nFinal: 142", "num_tokens": 19, "truncated": false}
+{"id": "test_0366", "prediction": 80, "completion": "31 + 49 = 80\nFinal: 80", "num_tokens": 17, "truncated": false}
+{"id": "test_0367", "prediction": 103, "completion": "44 + 59 = 103\nFinal: 103", "num_tokens": 19, "truncated": false}
+{"id": "test_0368", "prediction": 252, "completion": "86 - 44 = 42\n42 * 6 = 252\nFinal: 252", "num_tokens": 29, "truncated": false}
+{"id": "test_0369", "prediction": 107, "completion": "14 + 93 = 107\nFinal: 107", "num_tokens": 19, "truncated": false}
+{"id": "test_0370", "prediction": 53, "completion": "41 + 2 * 6 = 41 + 12 = 53\nFinal: 53", "num_tokens": 27, "truncated": false}
+{"id": "test_0371", "prediction": 208, "completion": "52 * 4 = 208\nFinal: 208", "num_tokens": 18, "truncated": false}
+{"id": "test_0372", "prediction": 92, "completion": "37 + 55 = 92\nFinal: 92", "num_tokens": 17, "truncated": false}
+{"id": "test_0373", "prediction": 624, "completion": "96 - 18 = 78\n78 * 8 = 624\nFinal: 624", "num_tokens": 29, "truncated": false}
+{"id": "test_0374", "prediction": 106, "completion": "51 + 55 = 106\nFinal: 106", "num_tokens": 19, "truncated": false}
+{"id": "test_0375", "prediction": 368, "completion": "92 * 4 = 368\nFinal: 368", "num_tokens": 18, "truncated": false}
+{"id": "test_0376", "prediction": 108, "completion": "98 + 2 * 5 = 98 + 10 = 108\nFinal: 108", "num_tokens": 29, "truncated": false}
+{"id": "test_0377", "prediction": 79, "completion": "34 + 45 = 79\nFinal: 79", "num_tokens": 17, "truncated": false}
+{"id": "test_0378", "prediction": 28, "completion": "80 - 52 = 28\nFinal: 28", "num_tokens": 17, "truncated": false}
+{"id": "test_0379", "prediction": 17, "completion": "86 - 69 = 17\nFinal: 17", "num_tokens": 17, "truncated": false}
+{"id": "test_0380", "prediction": 84, "completion": "14 * 6 = 84\nFinal: 84", "num_tokens": 16, "truncated": false}
+{"id": "test_0381", "prediction": 27, "completion": "26 - 23 = 3\n3 * 9 = 27\nFinal: 27", "num_tokens": 25, "truncated": false}
+{"id": "test_0382", "prediction": 2, "completion": "76 - 74 = 2\nFinal: 2", "num_tokens": 15, "truncated": false}
+{"id": "test_0383", "prediction": 128, "completion": "16 * 8 = 128\nFinal: 128", "num_tokens": 18, "truncated": false}
+{"id": "test_0384", "prediction": 702, "completion": "78 * 9 = 702\nFinal: 702", "num_tokens": 18, "truncated": false}
+{"id": "test_0385", "prediction": 45, "completion": "27 + 3 * 6 = 27 + 18 = 45\nFinal: 45", "num_tokens": 27, "truncated": false}
+{"id": "test_0386", "prediction": 5645, "completion": "65 * 8 = 520\n65 * 7 = 455\n520 + 45 = 565\n65 * 87 = 5655\n5655 - 10 = 5645\nFinal: 5645", "num_tokens": 71, "truncated": false}
+{"id": "test_0387", "prediction": 1728, "completion": "31 * 5 = 155\n31 * 8 = 248\n155 + 24 = 179\n31 * 58 = 1798\n1798 - 70 = 1728\nFINAL: 1728", "num_tokens": 71, "truncated": false}
+{"id": "test_0388", "prediction": 273, "completion": "91 * 3 = 273\nFinal: 273", "num_tokens": 18, "truncated": false}
+{"id": "test_0389", "prediction": 245, "completion": "93 - 44 = 49\n49 * 5 = 245\nFinal: 245", "num_tokens": 29, "truncated": false}
+{"id": "test_0390", "prediction": 81, "completion": "27 + 6 * 9 = 27 + 54 = 81\nFinal: 81", "num_tokens": 27, "truncated": false}
+{"id": "test_0391", "prediction": 3742, "completion": "44 * 8 = 352\n44 * 6 = 264\n352 + 26 = 378\n44 * 86 = 3784\n3784 - 42 = 3742\nFinal: 3742", "num_tokens": 71, "truncated": false}
+{"id": "test_0392", "prediction": 1055, "completion": "13 * 8 = 104\n13 * 4 = 52\n104 + 5 = 109\n13 * 84 = 1092\n1092 - 37 = 1055\nFINAL: 1055", "num_tokens": 69, "truncated": false}
+{"id": "test_0393", "prediction": 651, "completion": "93 * 7 = 651\nFinal: 651", "num_tokens": 18, "truncated": false}
+{"id": "test_0394", "prediction": 64, "completion": "29 + 35 = 64\nFinal: 64", "num_tokens": 17, "truncated": false}
+{"id": "test_0395", "prediction": 72, "completion": "81 - 45 = 36\n36 * 2 = 72\nFinal: 72", "num_tokens": 27, "truncated": false}
+{"id": "test_0396", "prediction": 1822, "completion": "33 * 5 = 165\n33 * 7 = 231\n165 + 23 = 188\n33 * 57 = 1881\n1881 - 59 = 1822\nFINAL: 1822", "num_tokens": 71, "truncated": false}
+{"id": "test_0397", "prediction": 64, "completion": "91 - 75 = 16\n16 * 4 = 64\nFinal: 64", "num_tokens": 27, "truncated": false}
+{"id": "test_0398", "prediction": 7813, "completion": "87 * 9 = 783\n87 * 90 = 7830\n7830 - 17 = 7813\nFinal: 7813", "num_tokens": 47, "truncated": false}
+{"id": "test_0399", "prediction": 408, "completion": "95 - 44 = 51\n51 * 8 = 408\nFinal: 408", "num_tokens": 29, "truncated": false}
+{"id": "test_0400", "prediction": 53, "completion": "33 + 4 * 5 = 33 + 20 = 53\nFinal: 53", "num_tokens": 27, "truncated": false}
+{"id": "test_0401", "prediction": 4199, "completion": "49 * 8 = 392\n49 * 6 = 294\n392 + 29 = 421\n49 * 86 = 4214\n4214 - 15 = 4199\nFinal: 4199", "num_tokens": 71, "truncated": false}
+{"id": "test_0402", "prediction": 51, "completion": "24 + 3 * 9 = 24 + 27 = 51\nFINAL: 51", "num_tokens": 27, "truncated": false}
+{"id": "test_0403", "prediction": 50, "completion": "67 - 17 = 50\nFinal: 50", "num_tokens": 17, "truncated": false}
+{"id": "test_0404", "prediction": 305, "completion": "92 - 31 = 61\n61 * 5 = 305\nFinal: 305", "num_tokens": 29, "truncated": false}
+{"id": "test_0405", "prediction": 93, "completion": "36 + 57 = 93\nFinal: 93", "num_tokens": 17, "truncated": false}
+{"id": "test_0406", "prediction": 475, "completion": "95 * 5 = 475\nFinal: 475", "num_tokens": 18, "truncated": false}
+{"id": "test_0407", "prediction": 108, "completion": "88 - 70 = 18\n18 * 6 = 108\nFinal: 108", "num_tokens": 29, "truncated": false}
+{"id": "test_0408", "prediction": 139, "completion": "47 + 92 = 139\nFinal: 139", "num_tokens": 19, "truncated": false}
+{"id": "test_0409", "prediction": 198, "completion": "33 * 6 = 198\nFinal: 198", "num_tokens": 18, "truncated": false}
+{"id": "test_0410", "prediction": 63, "completion": "18 + 45 = 63\nFinal: 63", "num_tokens": 17, "truncated": false}
+{"id": "test_0411", "prediction": 116, "completion": "18 + 98 = 116\nFinal: 116", "num_tokens": 19, "truncated": false}
+{"id": "test_0412", "prediction": 5350, "completion": "55 * 9 = 495\n55 * 9 = 495\n495 + 49 = 544\n55 * 99 = 5445\n5445 - 95 = 5350\nFinal: 5350", "num_tokens": 71, "truncated": false}
+{"id": "test_0413", "prediction": 17, "completion": "52 - 35 = 17\nFinal: 17", "num_tokens": 17, "truncated": false}
+{"id": "test_0414", "prediction": 63, "completion": "36 - 15 = 21\n21 * 3 = 63\nFINAL: 63", "num_tokens": 27, "truncated": false}
+{"id": "test_0415", "prediction": 593, "completion": "21 * 3 = 63\n21 * 2 = 42\n63 + 4 = 67\n21 * 32 = 672\n672 - 79 = 593\nFINAL: 593", "num_tokens": 62, "truncated": false}
+{"id": "test_0416", "prediction": 366, "completion": "11 * 3 = 33\n11 * 5 = 55\n33 + 5 = 38\n11 * 35 = 385\n385 - 19 = 366\nFINAL: 366", "num_tokens": 62, "truncated": false}
+{"id": "test_0417", "prediction": 64, "completion": "28 - 20 = 8\n8 * 8 = 64\nFinal: 64", "num_tokens": 25, "truncated": false}
+{"id": "test_0418", "prediction": 126, "completion": "95 - 32 = 63\n63 * 2 = 126\nFinal: 126", "num_tokens": 29, "truncated": false}
+{"id": "test_0419", "prediction": 4268, "completion": "44 * 9 = 396\n44 * 8 = 352\n396 + 35 = 431\n44 * 98 = 4312\n4312 - 44 = 4268\nFinal: 4268", "num_tokens": 71, "truncated": false}
+{"id": "test_0420", "prediction": 644, "completion": "92 * 7 = 644\nFinal: 644", "num_tokens": 18, "truncated": false}
+{"id": "test_0421", "prediction": 192, "completion": "48 * 4 = 192\nFinal: 192", "num_tokens": 18, "truncated": false}
+{"id": "test_0422", "prediction": 17, "completion": "94 - 77 = 17\nFinal: 17", "num_tokens": 17, "truncated": false}
+{"id": "test_0423", "prediction": 717, "completion": "17 * 4 = 68\n17 * 4 = 68\n68 + 6 = 74\n17 * 44 = 748\n748 - 31 = 717\nFINAL: 717", "num_tokens": 62, "truncated": false}
+{"id": "test_0424", "prediction": 32, "completion": "20 + 2 * 6 = 20 + 12 = 32\nFinal: 32", "num_tokens": 27, "truncated": false}
+{"id": "test_0425", "prediction": 31, "completion": "73 - 42 = 31\nFinal: 31", "num_tokens": 17, "truncated": false}
+{"id": "test_0426", "prediction": 5474, "completion": "65 * 8 = 520\n65 * 5 = 325\n520 + 32 = 552\n65 * 85 = 5525\n5525 - 51 = 5474\nFinal: 5474", "num_tokens": 71, "truncated": false}
+{"id": "test_0427", "prediction": 153, "completion": "74 + 79 = 153\nFinal: 153", "num_tokens": 19, "truncated": false}
+{"id": "test_0428", "prediction": 41, "completion": "74 - 33 = 41\nFinal: 41", "num_tokens": 17, "truncated": false}
+{"id": "test_0429", "prediction": 1190, "completion": "14 * 8 = 112\n14 * 7 = 98\n112 + 9 = 121\n14 * 87 = 1218\n1218 - 28 = 1190\nFINAL: 1190", "num_tokens": 69, "truncated": false}
+{"id": "test_0430", "prediction": 408, "completion": "51 * 8 = 408\nFinal: 408", "num_tokens": 18, "truncated": false}
+{"id": "test_0431", "prediction": 18, "completion": "64 - 62 = 2\n2 * 9 = 18\nFinal: 18", "num_tokens": 25, "truncated": false}
+{"id": "test_0432", "prediction": 22, "completion": "66 - 44 = 22\nFinal: 22", "num_tokens": 17, "truncated": false}
+{"id": "test_0433", "prediction": 48, "completion": "24 + 3 * 8 = 24 + 24 = 48\nFinal: 48", "num_tokens": 27, "truncated": false}
+{"id": "test_0434", "prediction": 20, "completion": "83 - 63 = 20\nFinal: 20", "num_tokens": 17, "truncated": false}
+{"id": "test_0435", "prediction": 113, "completion": "55 + 58 = 113\nFinal: 113", "num_tokens": 19, "truncated": false}
+{"id": "test_0436", "prediction": 90, "completion": "91 - 81 = 10\n10 * 9 = 90\nFinal: 90", "num_tokens": 27, "truncated": false}
+{"id": "test_0437", "prediction": 71, "completion": "57 + 2 * 7 = 57 + 14 = 71\nFinal: 71", "num_tokens": 27, "truncated": false}
+{"id": "test_0438", "prediction": 1916, "completion": "41 * 4 = 164\n41 * 8 = 328\n164 + 32 = 196\n41 * 48 = 1968\n1968 - 52 = 1916\nFINAL: 1916", "num_tokens": 71, "truncated": false}
+{"id": "test_0439", "prediction": 86, "completion": "16 + 70 = 86\nFinal: 86", "num_tokens": 17, "truncated": false}
+{"id": "test_0440", "prediction": 13, "completion": "67 - 54 = 13\nFinal: 13", "num_tokens": 17, "truncated": false}
+{"id": "test_0441", "prediction": 152, "completion": "19 * 8 = 152\nFinal: 152", "num_tokens": 18, "truncated": false}
+{"id": "test_0442", "prediction": 4080, "completion": "54 * 7 = 378\n54 * 7 = 378\n378 + 37 = 415\n54 * 77 = 4158\n4158 - 78 = 4080\nFinal: 4080", "num_tokens": 71, "truncated": false}
+{"id": "test_0443", "prediction": 24, "completion": "76 - 70 = 6\n6 * 4 = 24\nFinal: 24", "num_tokens": 25, "truncated": false}
+{"id": "test_0444", "prediction": 29, "completion": "23 + 2 * 3 = 23 + 6 = 29\nFinal: 29", "num_tokens": 26, "truncated": false}
+{"id": "test_0445", "prediction": 9, "completion": "94 - 85 = 9\nFinal: 9", "num_tokens": 15, "truncated": false}
+{"id": "test_0446", "prediction": 99, "completion": "32 + 67 = 99\nFinal: 99", "num_tokens": 17, "truncated": false}
+{"id": "test_0447", "prediction": 252, "completion": "36 * 7 = 252\nFinal: 252", "num_tokens": 18, "truncated": false}
+{"id": "test_0448", "prediction": 123, "completion": "50 + 73 = 123\nFinal: 123", "num_tokens": 19, "truncated": false}
+{"id": "test_0449", "prediction": 10, "completion": "25 - 15 = 10\nFinal: 10", "num_tokens": 17, "truncated": false}
+{"id": "test_0450", "prediction": 504, "completion": "63 * 8 = 504\nFinal: 504", "num_tokens": 18, "truncated": false}
+{"id": "test_0451", "prediction": 215, "completion": "92 - 49 = 43\n43 * 5 = 215\nFinal: 215", "num_tokens": 29, "truncated": false}
+{"id": "test_0452", "prediction": 76, "completion": "98 - 22 = 76\nFinal: 76", "num_tokens": 17, "truncated": false}
+{"id": "test_0453", "prediction": 450, "completion": "74 - 24 = 50\n50 * 9 = 450\nFinal: 450", "num_tokens": 29, "truncated": false}
+{"id": "test_0454", "prediction": 61, "completion": "49 + 3 * 4 = 49 + 12 = 61\nFinal: 61", "num_tokens": 27, "truncated": false}
+{"id": "test_0455", "prediction": 20, "completion": "80 - 60 = 20\nFinal: 20", "num_tokens": 17, "truncated": false}
+{"id": "test_0456", "prediction": 18, "completion": "48 - 45 = 3\n3 * 6 = 18\nFinal: 18", "num_tokens": 25, "truncated": false}
+{"id": "test_0457", "prediction": 1625, "completion": "22 * 7 = 154\n22 * 7 = 154\n154 + 15 = 169\n22 * 77 = 1694\n1694 - 69 = 1625\nFINAL: 1625", "num_tokens": 71, "truncated": false}
+{"id": "test_0458", "prediction": 114, "completion": "19 * 6 = 114\nFinal: 114", "num_tokens": 18, "truncated": false}
+{"id": "test_0459", "prediction": 192, "completion": "88 - 40 = 48\n48 * 4 = 192\nFinal: 192", "num_tokens": 29, "truncated": false}
+{"id": "test_0460", "prediction": 5265, "completion": "72 * 7 = 504\n72 * 4 = 288\n504 + 28 = 532\n72 * 74 = 5328\n5328 - 63 = 5265\nFinal: 5265", "num_tokens": 71, "truncated": false}
+{"id": "test_0461", "prediction": 136, "completion": "17 * 8 = 136\nFinal: 136", "num_tokens": 18, "truncated": false}
+{"id": "test_0462", "prediction": 81, "completion": "10 + 71 = 81\nFinal: 81", "num_tokens": 17, "truncated": false}
+{"id": "test_0463", "prediction": 435, "completion": "87 * 5 = 435\nFinal: 435", "num_tokens": 18, "truncated": false}
+{"id": "test_0464", "prediction": 920, "completion": "22 * 4 = 88\n22 * 6 = 132\n88 + 13 = 101\n22 * 46 = 1012\n1012 - 92 = 920\nFINAL: 920", "num_tokens": 67, "truncated": false}
+{"id": "test_0465", "prediction": 79, "completion": "98 - 19 = 79\nFinal: 79", "num_tokens": 17, "truncated": false}
+{"id": "test_0466", "prediction": 104, "completion": "62 + 6 * 7 = 62 + 42 = 104\nFinal: 104", "num_tokens": 29, "truncated": false}
+{"id": "test_0467", "prediction": 42, "completion": "21 * 2 = 42\nFinal: 42", "num_tokens": 16, "truncated": false}
+{"id": "test_0468", "prediction": 49, "completion": "13 + 6 * 6 = 13 + 36 = 49\nFinal: 49", "num_tokens": 27, "truncated": false}
+{"id": "test_0469", "prediction": 356, "completion": "89 * 4 = 356\nFinal: 356", "num_tokens": 18, "truncated": false}
+{"id": "test_0470", "prediction": 98, "completion": "14 * 7 = 98\nFinal: 98", "num_tokens": 16, "truncated": false}
+{"id": "test_0471", "prediction": 87, "completion": "52 + 5 * 7 = 52 + 35 = 87\nFinal: 87", "num_tokens": 27, "truncated": false}
+{"id": "test_0472", "prediction": 144, "completion": "92 - 74 = 18\n18 * 8 = 144\nFinal: 144", "num_tokens": 29, "truncated": false}
+{"id": "test_0473", "prediction": 71, "completion": "36 + 5 * 7 = 36 + 35 = 71\nFinal: 71", "num_tokens": 27, "truncated": false}
+{"id": "test_0474", "prediction": 1140, "completion": "26 * 4 = 104\n26 * 7 = 182\n104 + 18 = 122\n26 * 47 = 1222\n1222 - 82 = 1140\nFINAL: 1140", "num_tokens": 71, "truncated": false}
+{"id": "test_0475", "prediction": 2909, "completion": "50 * 5 = 250\n50 * 9 = 450\n250 + 45 = 295\n50 * 59 = 2950\n2950 - 51 = 2909\nFINAL: 2909", "num_tokens": 71, "truncated": false}
+{"id": "test_0476", "prediction": 54, "completion": "74 - 20 = 54\nFinal: 54", "num_tokens": 17, "truncated": false}
+{"id": "test_0477", "prediction": 118, "completion": "58 + 60 = 118\nFinal: 118", "num_tokens": 19, "truncated": false}
+{"id": "test_0478", "prediction": 115, "completion": "42 + 73 = 115\nFinal: 115", "num_tokens": 19, "truncated": false}
+{"id": "test_0479", "prediction": 92, "completion": "97 - 74 = 23\n23 * 4 = 92\nFinal: 92", "num_tokens": 27, "truncated": false}
+{"id": "test_0480", "prediction": 182, "completion": "91 * 2 = 182\nFinal: 182", "num_tokens": 18, "truncated": false}
+{"id": "test_0481", "prediction": 967, "completion": "14 * 7 = 98\n14 * 6 = 84\n98 + 8 = 106\n14 * 76 = 1064\n1064 - 97 = 967\nFINAL: 967", "num_tokens": 65, "truncated": false}
+{"id": "test_0482", "prediction": 45, "completion": "85 - 40 = 45\nFinal: 45", "num_tokens": 17, "truncated": false}
+{"id": "test_0483", "prediction": 53, "completion": "17 + 6 * 6 = 17 + 36 = 53\nFinal: 53", "num_tokens": 27, "truncated": false}
+{"id": "test_0484", "prediction": 24, "completion": "79 - 55 = 24\nFinal: 24", "num_tokens": 17, "truncated": false}
+{"id": "test_0485", "prediction": 98, "completion": "78 + 4 * 5 = 78 + 20 = 98\nFinal: 98", "num_tokens": 27, "truncated": false}
+{"id": "test_0486", "prediction": 92, "completion": "23 * 4 = 92\nFinal: 92", "num_tokens": 16, "truncated": false}
+{"id": "test_0487", "prediction": 66, "completion": "49 - 16 = 33\n33 * 2 = 66\nFinal: 66", "num_tokens": 27, "truncated": false}
+{"id": "test_0488", "prediction": 150, "completion": "43 - 18 = 25\n25 * 6 = 150\nFinal: 150", "num_tokens": 29, "truncated": false}
+{"id": "test_0489", "prediction": 460, "completion": "92 * 5 = 460\nFinal: 460", "num_tokens": 18, "truncated": false}
+{"id": "test_0490", "prediction": 45, "completion": "90 - 45 = 45\nFinal: 45", "num_tokens": 17, "truncated": false}
+{"id": "test_0491", "prediction": 2431, "completion": "35 * 7 = 245\n35 * 2 = 70\n245 + 7 = 252\n35 * 72 = 2520\n2520 - 89 = 2431\nFINAL: 2431", "num_tokens": 69, "truncated": false}
+{"id": "test_0492", "prediction": 70, "completion": "34 + 36 = 70\nFinal: 70", "num_tokens": 17, "truncated": false}
+{"id": "test_0493", "prediction": 585, "completion": "65 * 9 = 585\nFinal: 585", "num_tokens": 18, "truncated": false}
+{"id": "test_0494", "prediction": 152, "completion": "53 + 99 = 152\nFinal: 152", "num_tokens": 19, "truncated": false}
+{"id": "test_0495", "prediction": 63, "completion": "65 - 56 = 9\n9 * 7 = 63\nFinal: 63", "num_tokens": 25, "truncated": false}
+{"id": "test_0496", "prediction": 72, "completion": "54 - 45 = 9\n9 * 8 = 72\nFinal: 72", "num_tokens": 25, "truncated": false}
+{"id": "test_0497", "prediction": 98, "completion": "26 + 8 * 9 = 26 + 72 = 98\nFinal: 98", "num_tokens": 27, "truncated": false}
+{"id": "test_0498", "prediction": 96, "completion": "38 + 58 = 96\nFinal: 96", "num_tokens": 17, "truncated": false}
+{"id": "test_0499", "prediction": 20, "completion": "12 + 2 * 4 = 12 + 8 = 20\nFinal: 20", "num_tokens": 26, "truncated": false}
+{"id": "test_0500", "prediction": 86, "completion": "17 + 69 = 86\nFinal: 86", "num_tokens": 17, "truncated": false}
+{"id": "test_0501", "prediction": 108, "completion": "21 + 87 = 108\nFINAL: 108", "num_tokens": 19, "truncated": false}
+{"id": "test_0502", "prediction": 144, "completion": "59 + 85 = 144\nFinal: 144", "num_tokens": 19, "truncated": false}
+{"id": "test_0503", "prediction": 180, "completion": "84 + 96 = 180\nFinal: 180", "num_tokens": 19, "truncated": false}
+{"id": "test_0504", "prediction": 39, "completion": "62 - 23 = 39\nFinal: 39", "num_tokens": 17, "truncated": false}
+{"id": "test_0505", "prediction": 520, "completion": "65 * 8 = 520\nFinal: 520", "num_tokens": 18, "truncated": false}
+{"id": "test_0506", "prediction": 539, "completion": "91 - 14 = 77\n77 * 7 = 539\nFinal: 539", "num_tokens": 29, "truncated": false}
+{"id": "test_0507", "prediction": 61, "completion": "97 - 36 = 61\nFinal: 61", "num_tokens": 17, "truncated": false}
+{"id": "test_0508", "prediction": 90, "completion": "21 + 69 = 90\nFinal: 90", "num_tokens": 17, "truncated": false}
+{"id": "test_0509", "prediction": 84, "completion": "21 * 4 = 84\nFinal: 84", "num_tokens": 16, "truncated": false}
+{"id": "test_0510", "prediction": 35, "completion": "54 - 19 = 35\nFinal: 35", "num_tokens": 17, "truncated": false}
+{"id": "test_0511", "prediction": 216, "completion": "54 * 4 = 216\nFinal: 216", "num_tokens": 18, "truncated": false}
+{"id": "test_0512", "prediction": 69, "completion": "42 + 3 * 9 = 42 + 27 = 69\nFinal: 69", "num_tokens": 27, "truncated": false}
+{"id": "test_0513", "prediction": 91, "completion": "25 + 66 = 91\nFinal: 91", "num_tokens": 17, "truncated": false}
+{"id": "test_0514", "prediction": 102, "completion": "54 - 20 = 34\n34 * 3 = 102\nFinal: 102", "num_tokens": 29, "truncated": false}
+{"id": "test_0515", "prediction": 26, "completion": "54 - 28 = 26\nFinal: 26", "num_tokens": 17, "truncated": false}
+{"id": "test_0516", "prediction": 61, "completion": "53 + 2 * 4 = 53 + 8 = 61\nFinal: 61", "num_tokens": 26, "truncated": false}
+{"id": "test_0517", "prediction": 320, "completion": "51 - 11 = 40\n40 * 8 = 320\nFinal: 320", "num_tokens": 29, "truncated": false}
+{"id": "test_0518", "prediction": 63, "completion": "93 - 30 = 63\nFinal: 63", "num_tokens": 17, "truncated": false}
+{"id": "test_0519", "prediction": 94, "completion": "78 + 2 * 8 = 78 + 16 = 94\nFinal: 94", "num_tokens": 27, "truncated": false}
+{"id": "test_0520", "prediction": 297, "completion": "99 * 3 = 297\nFinal: 297", "num_tokens": 18, "truncated": false}
+{"id": "test_0521", "prediction": 22, "completion": "35 - 13 = 22\nFinal: 22", "num_tokens": 17, "truncated": false}
+{"id": "test_0522", "prediction": 252, "completion": "42 * 6 = 252\nFinal: 252", "num_tokens": 18, "truncated": false}
+{"id": "test_0523", "prediction": 117, "completion": "74 - 61 = 13\n13 * 9 = 117\nFinal: 117", "num_tokens": 29, "truncated": false}
+{"id": "test_0524", "prediction": 244, "completion": "61 * 4 = 244\nFinal: 244", "num_tokens": 18, "truncated": false}
+{"id": "test_0525", "prediction": 49, "completion": "29 - 22 = 7\n7 * 7 = 49\nFinal: 49", "num_tokens": 25, "truncated": false}
+{"id": "test_0526", "prediction": 208, "completion": "82 - 56 = 26\n26 * 8 = 208\nFinal: 208", "num_tokens": 29, "truncated": false}
+{"id": "test_0527", "prediction": 23, "completion": "11 + 2 * 6 = 11 + 12 = 23\nFinal: 23", "num_tokens": 27, "truncated": false}
+{"id": "test_0528", "prediction": 144, "completion": "64 + 80 = 144\nFinal: 144", "num_tokens": 19, "truncated": false}
+{"id": "test_0529", "prediction": 2096, "completion": "25 * 8 = 200\n25 * 5 = 125\n200 + 12 = 212\n25 * 85 = 2125\n2125 - 29 = 2096\nFINAL: 2096", "num_tokens": 71, "truncated": false}
+{"id": "test_0530", "prediction": 1, "completion": "90 - 89 = 1\nFinal: 1", "num_tokens": 15, "truncated": false}
+{"id": "test_0531", "prediction": 182, "completion": "84 + 98 = 182\nFinal: 182", "num_tokens": 19, "truncated": false}
+{"id": "test_0532", "prediction": 95, "completion": "71 + 3 * 8 = 71 + 24 = 95\nFinal: 95", "num_tokens": 27, "truncated": false}
+{"id": "test_0533", "prediction": 98, "completion": "25 + 73 = 98\nFinal: 98", "num_tokens": 17, "truncated": false}
+{"id": "test_0534", "prediction": 641, "completion": "23 * 3 = 69\n23 * 30 = 690\n690 - 49 = 641\nFinal: 641", "num_tokens": 42, "truncated": false}
+{"id": "test_0535", "prediction": 82, "completion": "92 - 10 = 82\nFinal: 82", "num_tokens": 17, "truncated": false}
+{"id": "test_0536", "prediction": 105, "completion": "45 + 60 = 105\nFinal: 105", "num_tokens": 19, "truncated": false}
+{"id": "test_0537", "prediction": 630, "completion": "70 * 9 = 630\nFinal: 630", "num_tokens": 18, "truncated": false}
+{"id": "test_0538", "prediction": 3825, "completion": "58 * 6 = 348\n58 * 7 = 406\n348 + 40 = 388\n58 * 67 = 3886\n3886 - 61 = 3825\nFinal: 3825", "num_tokens": 71, "truncated": false}
+{"id": "test_0539", "prediction": 121, "completion": "65 + 7 * 8 = 65 + 56 = 121\nFinal: 121", "num_tokens": 29, "truncated": false}
+{"id": "test_0540", "prediction": 111, "completion": "72 - 35 = 37\n37 * 3 = 111\nFinal: 111", "num_tokens": 29, "truncated": false}
+{"id": "test_0541", "prediction": 90, "completion": "44 + 46 = 90\nFinal: 90", "num_tokens": 17, "truncated": false}
+{"id": "test_0542", "prediction": 483, "completion": "84 - 15 = 69\n69 * 7 = 483\nFinal: 483", "num_tokens": 29, "truncated": false}
+{"id": "test_0543", "prediction": 948, "completion": "16 * 6 = 96\n16 * 2 = 32\n96 + 3 = 99\n16 * 62 = 992\n992 - 44 = 948\nFINAL: 948", "num_tokens": 62, "truncated": false}
+{"id": "test_0544", "prediction": 127, "completion": "64 + 7 * 9 = 64 + 63 = 127\nFinal: 127", "num_tokens": 29, "truncated": false}
+{"id": "test_0545", "prediction": 3787, "completion": "44 * 8 = 352\n44 * 8 = 352\n352 + 35 = 387\n44 * 88 = 3872\n3872 - 85 = 3787\nFinal: 3787", "num_tokens": 71, "truncated": false}
+{"id": "test_0546", "prediction": 152, "completion": "62 + 90 = 152\nFinal: 152", "num_tokens": 19, "truncated": false}
+{"id": "test_0547", "prediction": 79, "completion": "61 + 3 * 6 = 61 + 18 = 79\nFinal: 79", "num_tokens": 27, "truncated": false}
+{"id": "test_0548", "prediction": 150, "completion": "78 + 8 * 9 = 78 + 72 = 150\nFinal: 150", "num_tokens": 29, "truncated": false}
+{"id": "test_0549", "prediction": 1457, "completion": "30 * 5 = 150\n30 * 1 = 30\n150 + 3 = 153\n30 * 51 = 1530\n1530 - 73 = 1457\nFINAL: 1457", "num_tokens": 69, "truncated": false}
+{"id": "test_0550", "prediction": 1278, "completion": "22 * 6 = 132\n22 * 60 = 1320\n1320 - 42 = 1278\nFINAL: 1278", "num_tokens": 47, "truncated": false}
+{"id": "test_0551", "prediction": 88, "completion": "17 + 71 = 88\nFinal: 88", "num_tokens": 17, "truncated": false}
+{"id": "test_0552", "prediction": 5, "completion": "58 - 57 = 1\n1 * 5 = 5\nFinal: 5", "num_tokens": 23, "truncated": false}
+{"id": "test_0553", "prediction": 31, "completion": "11 + 4 * 5 = 11 + 20 = 31\nFinal: 31", "num_tokens": 27, "truncated": false}
+{"id": "test_0554", "prediction": 597, "completion": "11 * 6 = 66\n11 * 3 = 33\n66 + 3 = 69\n11 * 63 = 693\n693 - 96 = 597\nFINAL: 597", "num_tokens": 62, "truncated": false}
+{"id": "test_0555", "prediction": 151, "completion": "71 + 80 = 151\nFinal: 151", "num_tokens": 19, "truncated": false}
+{"id": "test_0556", "prediction": 98, "completion": "49 * 2 = 98\nFinal: 98", "num_tokens": 16, "truncated": false}
+{"id": "test_0557", "prediction": 88, "completion": "98 - 10 = 88\nFinal: 88", "num_tokens": 17, "truncated": false}
+{"id": "test_0558", "prediction": 1525, "completion": "33 * 4 = 132\n33 * 7 = 231\n132 + 23 = 155\n33 * 47 = 1551\n1551 - 26 = 1525\nFinal: 1525", "num_tokens": 71, "truncated": false}
+{"id": "test_0559", "prediction": 43, "completion": "16 + 3 * 9 = 16 + 27 = 43\nFinal: 43", "num_tokens": 27, "truncated": false}
+{"id": "test_0560", "prediction": 2157, "completion": "29 * 7 = 203\n29 * 5 = 145\n203 + 14 = 217\n29 * 75 = 2175\n2175 - 18 = 2157\nFINAL: 2157", "num_tokens": 71, "truncated": false}
+{"id": "test_0561", "prediction": 52, "completion": "37 + 3 * 5 = 37 + 15 = 52\nFinal: 52", "num_tokens": 27, "truncated": false}
+{"id": "test_0562", "prediction": 1847, "completion": "20 * 9 = 180\n20 * 4 = 80\n180 + 8 = 188\n20 * 94 = 1880\n1880 - 33 = 1847\nFINAL: 1847", "num_tokens": 69, "truncated": false}
+{"id": "test_0563", "prediction": 96, "completion": "88 + 2 * 4 = 88 + 8 = 96\nFinal: 96", "num_tokens": 26, "truncated": false}
+{"id": "test_0564", "prediction": 256, "completion": "64 * 4 = 256\nFinal: 256", "num_tokens": 18, "truncated": false}
+{"id": "test_0565", "prediction": 3846, "completion": "57 * 6 = 342\n57 * 9 = 513\n342 + 51 = 393\n57 * 69 = 3933\n3933 - 87 = 3846\nFinal: 3846", "num_tokens": 71, "truncated": false}
+{"id": "test_0566", "prediction": 142, "completion": "69 + 73 = 142\nFinal: 142", "num_tokens": 19, "truncated": false}
+{"id": "test_0567", "prediction": 98, "completion": "42 + 7 * 8 = 42 + 56 = 98\nFinal: 98", "num_tokens": 27, "truncated": false}
+{"id": "test_0568", "prediction": 2933, "completion": "36 * 8 = 288\n36 * 4 = 144\n288 + 14 = 302\n36 * 84 = 3024\n3024 - 91 = 2933\nFinal: 2933", "num_tokens": 71, "truncated": false}
+{"id": "test_0569", "prediction": 406, "completion": "86 - 28 = 58\n58 * 7 = 406\nFinal: 406", "num_tokens": 29, "truncated": false}
+{"id": "test_0570", "prediction": 102, "completion": "34 + 68 = 102\nFinal: 102", "num_tokens": 19, "truncated": false}
+{"id": "test_0571", "prediction": 44, "completion": "82 - 38 = 44\nFinal: 44", "num_tokens": 17, "truncated": false}
+{"id": "test_0572", "prediction": 22, "completion": "72 - 50 = 22\nFinal: 22", "num_tokens": 17, "truncated": false}
+{"id": "test_0573", "prediction": 6276, "completion": "79 * 8 = 632\n79 * 80 = 6320\n6320 - 44 = 6276\nFinal: 6276", "num_tokens": 47, "truncated": false}
+{"id": "test_0574", "prediction": 132, "completion": "84 + 6 * 8 = 84 + 48 = 132\nFinal: 132", "num_tokens": 29, "truncated": false}
+{"id": "test_0575", "prediction": 156, "completion": "92 + 8 * 8 = 92 + 64 = 156\nFinal: 156", "num_tokens": 29, "truncated": false}
+{"id": "test_0576", "prediction": 67, "completion": "51 + 2 * 8 = 51 + 16 = 67\nFinal: 67", "num_tokens": 27, "truncated": false}
+{"id": "test_0577", "prediction": 736, "completion": "11 * 7 = 77\n11 * 2 = 22\n77 + 2 = 79\n11 * 72 = 792\n792 - 56 = 736\nFINAL: 736", "num_tokens": 62, "truncated": false}
+{"id": "test_0578", "prediction": 151, "completion": "67 + 84 = 151\nFinal: 151", "num_tokens": 19, "truncated": false}
+{"id": "test_0579", "prediction": 104, "completion": "70 - 18 = 52\n52 * 2 = 104\nFinal: 104", "num_tokens": 29, "truncated": false}
+{"id": "test_0580", "prediction": 70, "completion": "56 + 2 * 7 = 56 + 14 = 70\nFinal: 70", "num_tokens": 27, "truncated": false}
+{"id": "test_0581", "prediction": 44, "completion": "48 - 26 = 22\n22 * 2 = 44\nFINAL: 44", "num_tokens": 27, "truncated": false}
+{"id": "test_0582", "prediction": 117, "completion": "99 + 3 * 6 = 99 + 18 = 117\nFinal: 117", "num_tokens": 29, "truncated": false}
+{"id": "test_0583", "prediction": 4150, "completion": "50 * 8 = 400\n50 * 4 = 200\n400 + 20 = 420\n50 * 84 = 4200\n4200 - 50 = 4150\nFinal: 4150", "num_tokens": 71, "truncated": false}
+{"id": "test_0584", "prediction": 50, "completion": "35 - 25 = 10\n10 * 5 = 50\nFINAL: 50", "num_tokens": 27, "truncated": false}
+{"id": "test_0585", "prediction": 342, "completion": "56 - 18 = 38\n38 * 9 = 342\nFinal: 342", "num_tokens": 29, "truncated": false}
+{"id": "test_0586", "prediction": 73, "completion": "17 + 7 * 8 = 17 + 56 = 73\nFinal: 73", "num_tokens": 27, "truncated": false}
+{"id": "test_0587", "prediction": 117, "completion": "45 + 8 * 9 = 45 + 72 = 117\nFinal: 117", "num_tokens": 29, "truncated": false}
+{"id": "test_0588", "prediction": 624, "completion": "12 * 5 = 60\n12 * 6 = 72\n60 + 7 = 67\n12 * 56 = 672\n672 - 48 = 624\nFINAL: 624", "num_tokens": 62, "truncated": false}
+{"id": "test_0589", "prediction": 265, "completion": "70 - 17 = 53\n53 * 5 = 265\nFinal: 265", "num_tokens": 29, "truncated": false}
+{"id": "test_0590", "prediction": 8577, "completion": "91 * 9 = 819\n91 * 5 = 455\n819 + 45 = 864\n91 * 95 = 8645\n8645 - 68 = 8577\nFinal: 8577", "num_tokens": 71, "truncated": false}
+{"id": "test_0591", "prediction": 198, "completion": "22 * 9 = 198\nFinal: 198", "num_tokens": 18, "truncated": false}
+{"id": "test_0592", "prediction": 402, "completion": "67 * 6 = 402\nFinal: 402", "num_tokens": 18, "truncated": false}
+{"id": "test_0593", "prediction": 115, "completion": "50 + 65 = 115\nFinal: 115", "num_tokens": 19, "truncated": false}
+{"id": "test_0594", "prediction": 413, "completion": "88 - 29 = 59\n59 * 7 = 413\nFinal: 413", "num_tokens": 29, "truncated": false}
+{"id": "test_0595", "prediction": 30, "completion": "21 + 3 * 3 = 21 + 9 = 30\nFinal: 30", "num_tokens": 26, "truncated": false}
+{"id": "test_0596", "prediction": 1456, "completion": "38 * 3 = 114\n38 * 9 = 342\n114 + 34 = 148\n38 * 39 = 1482\n1482 - 26 = 1456\nFINAL: 1456", "num_tokens": 71, "truncated": false}
+{"id": "test_0597", "prediction": 60, "completion": "93 - 33 = 60\nFinal: 60", "num_tokens": 17, "truncated": false}
+{"id": "test_0598", "prediction": 464, "completion": "76 - 18 = 58\n58 * 8 = 464\nFinal: 464", "num_tokens": 29, "truncated": false}
+{"id": "test_0599", "prediction": 192, "completion": "76 - 44 = 32\n32 * 6 = 192\nFinal: 192", "num_tokens": 29, "truncated": false}

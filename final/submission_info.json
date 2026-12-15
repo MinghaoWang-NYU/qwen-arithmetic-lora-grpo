@@ -1,0 +1,22 @@
+{
+  "rows": 600,
+  "invalid": 0,
+  "md5": "59f84137fc424524ea7deee4038ec682",
+  "settings": {
+    "data": "starter_kit/test.csv",
+    "adapter": "final/adapter",
+    "prompt": "P7",
+    "decoding": "greedy (do_sample=False, num_beams=1, repetition_penalty=1.0)",
+    "max_new_tokens": 128,
+    "batch": 16,
+    "dtype": "bf16",
+    "seconds": 52.4,
+    "python": "3.12.3",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.52.4",
+    "trl": "0.18.1",
+    "peft": "0.15.2",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "gpu": "NVIDIA RTX 6000 Ada Generation"
+  }
+}

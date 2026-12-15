@@ -1,0 +1,3 @@
+{"base": "s2_m1.json", "run_name": "s7_m1", "priority": "high",
+ "description": "S7 stage 1: GRPO from the S7 SFT adapter on all 1,800 training questions, prompt P7, reward R5 (R0 plus 0.2 for a correct answer in the P7 layout), otherwise as S2 stage 1",
+ "prompt": "P7", "reward": "R5", "init_adapter": "runs/s7_sft/adapter"}

@@ -1,0 +1,7 @@
+{
+  "prompt": "P1",
+  "lr": 5e-05,
+  "lr_second": 1e-05,
+  "final_run": "s7_soup8",
+  "hedge_run": "s2_soup8"
+}

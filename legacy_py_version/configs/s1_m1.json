@@ -1,0 +1,3 @@
+{"base": "m1.json", "run_name": "s1_m1", "priority": "conditional",
+ "description": "S1: GRPO stage 1 continuing the SFT adapter, otherwise as M1",
+ "init_adapter": "runs/s1_sft/adapter"}

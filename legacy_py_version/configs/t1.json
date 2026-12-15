@@ -1,0 +1,3 @@
+{"base": "grpo_base.json", "run_name": "t1", "priority": "required",
+ "description": "T1: main configuration for 10 steps to measure seconds per step",
+ "learning_rate": 2e-5, "max_steps": 10, "save_steps": 1000}

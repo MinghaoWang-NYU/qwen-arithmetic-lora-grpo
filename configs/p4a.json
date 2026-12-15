@@ -1,0 +1,3 @@
+{"base": "grpo_base.json", "run_name": "p4a", "priority": "high",
+ "description": "P4a: continues M2 with prompt P4 (two-digit multiplications split into tens and ones) on all 1,800 training questions, 1 epoch",
+ "prompt": "P4", "init_adapter": "runs/m2/adapter"}

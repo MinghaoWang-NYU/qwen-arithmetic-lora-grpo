@@ -1,0 +1,4 @@
+{"base": "p4a.json", "run_name": "p4b", "priority": "high",
+ "description": "P4b: continues P4a with P4 on the questions it has not mastered (pass rates P4PR), G=16, temperature 1.0",
+ "init_adapter": "runs/p4a/adapter", "train_ids": "runs/p4pr/stage2_ids.txt",
+ "num_generations": 16, "max_steps": 250, "temperature": 1.0}

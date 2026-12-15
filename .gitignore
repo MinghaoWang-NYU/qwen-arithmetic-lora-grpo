@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# created when the notebooks run
+runs/
+legacy_py_version/runs/
+# course data: unzip the starter kit from Brightspace / Kaggle here
+starter_kit/
+legacy_py_version/starter_kit/

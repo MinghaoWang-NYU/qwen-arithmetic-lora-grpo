@@ -1,0 +1,42 @@
+{
+  "b0": {
+    "public": 0.47222,
+    "private": 0.47142
+  },
+  "m1": {
+    "public": 0.91666,
+    "private": 0.93095
+  },
+  "m2": {
+    "public": 0.93333,
+    "private": 0.93095
+  },
+  "p4b": {
+    "public": 0.93333,
+    "private": 0.95
+  },
+  "s2_m1": {
+    "public": 0.98333,
+    "private": 0.98571
+  },
+  "s4_m1": {
+    "public": 0.98888,
+    "private": 0.99047
+  },
+  "s2_soup8": {
+    "public": 0.97777,
+    "private": 0.99285
+  },
+  "s7_soup8": {
+    "public": 0.99444,
+    "private": 0.99761
+  },
+  "s2_m2": {
+    "public": 0.97777,
+    "private": 0.9738
+  },
+  "s2_m1_s44": {
+    "public": 0.98333,
+    "private": 0.98571
+  }
+}

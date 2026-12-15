@@ -1,0 +1,52 @@
+{
+  "n": 300,
+  "all": {
+    "accuracy": 0.9966666666666667,
+    "correct": 299,
+    "n": 300
+  },
+  "easy": {
+    "accuracy": 1.0,
+    "correct": 100,
+    "n": 100
+  },
+  "medium": {
+    "accuracy": 1.0,
+    "correct": 100,
+    "n": 100
+  },
+  "hard": {
+    "accuracy": 0.99,
+    "correct": 99,
+    "n": 100
+  },
+  "invalid_rate": 0.0,
+  "truncated_rate": 0.0,
+  "mean_tokens": 29.256666666666668,
+  "by_template": {
+    "(nn - nn) * n": {
+      "accuracy": 1.0,
+      "n": 50
+    },
+    "nn * n": {
+      "accuracy": 1.0,
+      "n": 50
+    },
+    "nn * nn - nn": {
+      "accuracy": 0.98,
+      "n": 50
+    },
+    "nn + n * n": {
+      "accuracy": 1.0,
+      "n": 50
+    },
+    "nn + nn": {
+      "accuracy": 1.0,
+      "n": 50
+    },
+    "nn - nn": {
+      "accuracy": 1.0,
+      "n": 50
+    }
+  }
+}

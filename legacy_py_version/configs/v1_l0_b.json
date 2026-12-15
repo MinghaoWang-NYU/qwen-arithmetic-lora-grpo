@@ -1,0 +1,3 @@
+{"base": "v1_l0_a.json", "run_name": "v1_l0_b", "priority": "required",
+ "description": "V1: L0 (q_proj and v_proj, r=8, 540,672 parameters) at the second-best LR, otherwise as M1",
+ "learning_rate": "@lr_second"}

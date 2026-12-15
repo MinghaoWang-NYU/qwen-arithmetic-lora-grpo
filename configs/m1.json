@@ -1,0 +1,2 @@
+{"base": "grpo_base.json", "run_name": "m1", "priority": "required",
+ "description": "M1: main stage 1, L1, chosen LR, all 1,800 training questions in random order, 1 epoch"}

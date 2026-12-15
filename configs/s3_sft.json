@@ -1,0 +1,3 @@
+{"base": "s2_sft.json", "run_name": "s3_sft", "priority": "high",
+ "description": "S3 SFT: as S2 SFT, but on the composed answers chosen in notebook 17 (runs/s3_traces), whose additions and subtractions may be split into finer lines",
+ "samples": "runs/s3_traces/samples.jsonl"}

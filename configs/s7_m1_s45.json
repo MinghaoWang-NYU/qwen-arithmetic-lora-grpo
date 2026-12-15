@@ -1,0 +1,2 @@
+{"base": "s7_m1.json", "run_name": "s7_m1_s45", "priority": "high",
+ "description": "S7 stage 1 replicate with seed 45 (same S7 SFT adapter and settings)", "seed": 45}

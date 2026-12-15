@@ -1,0 +1,5 @@
+{
+  "prompt": "P7",
+  "max_new_tokens": 128,
+  "decoding": "greedy"
+}
