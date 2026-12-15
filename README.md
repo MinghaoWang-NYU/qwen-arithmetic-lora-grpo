@@ -1,7 +1,7 @@
 # Arithmetic reasoning with LoRA and GRPO on Qwen2.5-0.5B-Instruct
 
 NYU Tandon Deep Learning F26, Project 2 ([Kaggle competition](https://www.kaggle.com/competitions/nyu-dl-f26-project-2)).
-Team "AI don't kill me plz": Minghao Wang, Xinyue Chen.
+Team "AI don't kill me plz": Minghao Wang, Xinyue Chen, Ningning Han.
 
 The base model Qwen2.5-0.5B-Instruct stays frozen. One LoRA adapter (549,888 trainable parameters) is trained on the
 1,800 provided training questions only:
